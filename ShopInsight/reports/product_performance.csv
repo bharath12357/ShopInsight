@@ -1,0 +1,201 @@
+product_id,product_name,product_category,quantity,revenue
+P0170,Fashion Item 170,Fashion,1056,105075.64
+P0054,Books Item 54,Books,468,6600.82
+P0150,Books Item 150,Books,239,5874.28
+P0113,Sports Item 113,Sports,182,4970.28
+P0180,Pet Item 180,Pet Supplies,135,1563.31
+P0155,Health Item 155,Health,124,5863.6
+P0175,Toys Item 175,Toys,116,7084.81
+P0143,Health Item 143,Health,113,5945.43
+P0153,Furniture Item 153,Furniture,107,12497.3
+P0101,Sports Item 101,Sports,105,5078.78
+P0177,Furniture Item 177,Furniture,102,49162.38
+P0102,Books Item 102,Books,101,590.53
+P0072,Pet Item 72,Pet Supplies,97,821.98
+P0120,Pet Item 120,Pet Supplies,96,1276.22
+P0077,Sports Item 77,Sports,94,19012.33
+P0191,Health Item 191,Health,89,1426.52
+P0089,Sports Item 89,Sports,85,1537.28
+P0111,Home Item 111,Home & Kitchen,82,6861.56
+P0098,Fashion Item 98,Fashion,81,9159.38
+P0035,Health Item 35,Health,78,1424.47
+P0164,Grocery Item 164,Grocery,78,646.43
+P0103,Toys Item 103,Toys,74,1752.08
+P0062,Fashion Item 62,Fashion,74,2415.62
+P0095,Health Item 95,Health,73,6332.26
+P0082,Automotive Item 82,Automotive,73,2908.58
+P0006,Books Item 6,Books,71,437.05
+P0117,Furniture Item 117,Furniture,70,12344.29
+P0166,Automotive Item 166,Automotive,68,12628.6
+P0160,Beauty Item 160,Beauty,67,816.34
+P0080,Grocery Item 80,Grocery,67,1986.64
+P0134,Fashion Item 134,Fashion,65,5438.09
+P0188,Grocery Item 188,Grocery,65,361.09
+P0106,Automotive Item 106,Automotive,64,23386.14
+P0158,Fashion Item 158,Fashion,63,2466.23
+P0099,Home Item 99,Home & Kitchen,62,4282.06
+P0048,Pet Item 48,Pet Supplies,59,2883.26
+P0021,Furniture Item 21,Furniture,59,25594.67
+P0064,Beauty Item 64,Beauty,58,3156.73
+P0007,Toys Item 7,Toys,57,1269.38
+P0152,Grocery Item 152,Grocery,56,500.48
+P0001,Electronics Item 1,Electronics,53,36199.0
+P0178,Automotive Item 178,Automotive,52,13608.26
+P0181,Electronics Item 181,Electronics,51,39407.47
+P0127,Toys Item 127,Toys,51,4601.86
+P0019,Toys Item 19,Toys,48,1025.55
+P0033,Furniture Item 33,Furniture,48,11664.75
+P0132,Pet Item 132,Pet Supplies,47,898.9
+P0085,Electronics Item 85,Electronics,46,4146.79
+P0059,Health Item 59,Health,45,2717.05
+P0037,Electronics Item 37,Electronics,45,5386.93
+P0027,Home Item 27,Home & Kitchen,45,1152.94
+P0187,Toys Item 187,Toys,45,545.94
+P0045,Furniture Item 45,Furniture,44,2622.37
+P0068,Grocery Item 68,Grocery,44,192.18
+P0130,Automotive Item 130,Automotive,43,1361.3
+P0029,Sports Item 29,Sports,43,2207.54
+P0090,Books Item 90,Books,42,399.29
+P0124,Beauty Item 124,Beauty,41,494.9
+P0146,Fashion Item 146,Fashion,40,1063.21
+P0162,Books Item 162,Books,40,956.66
+P0128,Grocery Item 128,Grocery,40,365.24
+P0074,Fashion Item 74,Fashion,40,4289.29
+P0015,Home Item 15,Home & Kitchen,39,3789.39
+P0110,Fashion Item 110,Fashion,38,641.92
+P0008,Grocery Item 8,Grocery,38,152.29
+P0061,Electronics Item 61,Electronics,38,13543.46
+P0075,Home Item 75,Home & Kitchen,38,5804.66
+P0023,Health Item 23,Health,38,1057.14
+P0004,Beauty Item 4,Beauty,37,1129.12
+P0148,Beauty Item 148,Beauty,36,451.14
+P0065,Sports Item 65,Sports,36,1343.64
+P0016,Beauty Item 16,Beauty,35,2010.76
+P0105,Furniture Item 105,Furniture,35,3075.34
+P0003,Home Item 3,Home & Kitchen,35,809.45
+P0005,Sports Item 5,Sports,35,3924.89
+P0049,Electronics Item 49,Electronics,35,8510.23
+P0018,Books Item 18,Books,35,1387.45
+P0194,Fashion Item 194,Fashion,35,2628.76
+P0108,Pet Item 108,Pet Supplies,34,2238.47
+P0165,Furniture Item 165,Furniture,34,5033.41
+P0087,Home Item 87,Home & Kitchen,34,6946.63
+P0009,Furniture Item 9,Furniture,34,4367.37
+P0055,Toys Item 55,Toys,34,2787.76
+P0115,Toys Item 115,Toys,34,2656.96
+P0118,Automotive Item 118,Automotive,34,1774.93
+P0024,Pet Item 24,Pet Supplies,33,511.34
+P0044,Grocery Item 44,Grocery,33,833.91
+P0042,Books Item 42,Books,33,678.68
+P0172,Beauty Item 172,Beauty,33,273.41
+P0100,Beauty Item 100,Beauty,33,637.53
+P0129,Furniture Item 129,Furniture,33,2357.22
+P0083,Health Item 83,Health,33,294.73
+P0196,Beauty Item 196,Beauty,32,409.0
+P0142,Automotive Item 142,Automotive,31,2103.3
+P0186,Books Item 186,Books,31,640.11
+P0159,Home Item 159,Home & Kitchen,30,1109.57
+P0123,Home Item 123,Home & Kitchen,30,889.88
+P0144,Pet Item 144,Pet Supplies,29,287.16
+P0163,Toys Item 163,Toys,29,448.32
+P0136,Beauty Item 136,Beauty,29,1014.94
+P0034,Automotive Item 34,Automotive,29,3826.31
+P0002,Fashion Item 2,Fashion,28,1117.66
+P0192,Pet Item 192,Pet Supplies,28,320.69
+P0038,Fashion Item 38,Fashion,28,948.95
+P0046,Automotive Item 46,Automotive,28,3956.69
+P0069,Furniture Item 69,Furniture,27,4035.34
+P0176,Grocery Item 176,Grocery,27,138.55
+P0070,Automotive Item 70,Automotive,26,444.1
+P0199,Toys Item 199,Toys,26,730.81
+P0185,Sports Item 185,Sports,25,1268.03
+P0139,Toys Item 139,Toys,25,2063.82
+P0151,Toys Item 151,Toys,25,308.43
+P0149,Sports Item 149,Sports,25,1815.32
+P0141,Furniture Item 141,Furniture,25,5187.01
+P0097,Electronics Item 97,Electronics,25,7267.0
+P0096,Pet Item 96,Pet Supplies,25,1054.13
+P0041,Sports Item 41,Sports,25,5975.96
+P0056,Grocery Item 56,Grocery,25,551.42
+P0060,Pet Item 60,Pet Supplies,25,594.53
+P0020,Grocery Item 20,Grocery,25,698.67
+P0031,Toys Item 31,Toys,25,1861.01
+P0131,Health Item 131,Health,24,218.22
+P0057,Furniture Item 57,Furniture,24,6290.55
+P0030,Books Item 30,Books,24,457.69
+P0173,Sports Item 173,Sports,24,1572.75
+P0092,Grocery Item 92,Grocery,24,88.06
+P0190,Automotive Item 190,Automotive,24,5242.55
+P0200,Grocery Item 200,Grocery,23,82.93
+P0063,Home Item 63,Home & Kitchen,23,614.47
+P0157,Electronics Item 157,Electronics,23,11281.17
+P0154,Automotive Item 154,Automotive,23,524.56
+P0195,Home Item 195,Home & Kitchen,23,1190.55
+P0179,Health Item 179,Health,23,400.88
+P0193,Electronics Item 193,Electronics,23,5465.05
+P0013,Electronics Item 13,Electronics,23,18193.99
+P0036,Pet Item 36,Pet Supplies,22,331.37
+P0198,Books Item 198,Books,22,119.12
+P0183,Home Item 183,Home & Kitchen,22,680.52
+P0025,Electronics Item 25,Electronics,22,7127.92
+P0067,Toys Item 67,Toys,22,543.13
+P0032,Grocery Item 32,Grocery,22,142.4
+P0017,Sports Item 17,Sports,22,3856.08
+P0084,Pet Item 84,Pet Supplies,22,997.72
+P0122,Fashion Item 122,Fashion,22,520.09
+P0140,Grocery Item 140,Grocery,22,175.85
+P0168,Pet Item 168,Pet Supplies,22,1114.96
+P0171,Home Item 171,Home & Kitchen,21,1320.74
+P0026,Fashion Item 26,Fashion,21,597.48
+P0076,Beauty Item 76,Beauty,21,201.36
+P0104,Grocery Item 104,Grocery,21,254.86
+P0167,Health Item 167,Health,21,588.8
+P0119,Health Item 119,Health,21,664.03
+P0010,Automotive Item 10,Automotive,20,361.67
+P0169,Electronics Item 169,Electronics,20,7406.57
+P0088,Beauty Item 88,Beauty,20,402.07
+P0107,Health Item 107,Health,20,588.88
+P0174,Books Item 174,Books,20,326.55
+P0161,Sports Item 161,Sports,20,943.61
+P0022,Automotive Item 22,Automotive,20,7404.83
+P0094,Automotive Item 94,Automotive,19,7084.82
+P0197,Sports Item 197,Sports,19,1544.09
+P0091,Toys Item 91,Toys,19,307.57
+P0112,Beauty Item 112,Beauty,19,532.44
+P0133,Electronics Item 133,Electronics,19,4967.59
+P0053,Sports Item 53,Sports,19,464.0
+P0047,Health Item 47,Health,19,164.67
+P0058,Automotive Item 58,Automotive,19,973.34
+P0189,Furniture Item 189,Furniture,19,1576.39
+P0114,Books Item 114,Books,18,326.79
+P0093,Furniture Item 93,Furniture,18,6009.15
+P0028,Beauty Item 28,Beauty,18,576.3
+P0184,Beauty Item 184,Beauty,17,154.51
+P0182,Fashion Item 182,Fashion,17,847.9
+P0156,Pet Item 156,Pet Supplies,17,334.46
+P0086,Fashion Item 86,Fashion,17,344.06
+P0145,Electronics Item 145,Electronics,17,8457.99
+P0050,Fashion Item 50,Fashion,16,1183.42
+P0052,Beauty Item 52,Beauty,16,462.32
+P0051,Home Item 51,Home & Kitchen,16,2987.77
+P0126,Books Item 126,Books,16,234.65
+P0109,Electronics Item 109,Electronics,16,1401.51
+P0135,Home Item 135,Home & Kitchen,16,2300.67
+P0043,Toys Item 43,Toys,15,1180.38
+P0014,Fashion Item 14,Fashion,15,274.36
+P0012,Pet Item 12,Pet Supplies,15,146.9
+P0011,Health Item 11,Health,15,237.57
+P0147,Home Item 147,Home & Kitchen,15,3315.2
+P0116,Grocery Item 116,Grocery,14,50.66
+P0073,Electronics Item 73,Electronics,14,2560.38
+P0121,Electronics Item 121,Electronics,13,5268.32
+P0071,Health Item 71,Health,13,388.36
+P0079,Toys Item 79,Toys,11,96.69
+P0138,Books Item 138,Books,11,218.89
+P0137,Sports Item 137,Sports,11,1059.01
+P0078,Books Item 78,Books,11,128.4
+P0040,Beauty Item 40,Beauty,10,144.98
+P0066,Books Item 66,Books,9,45.96
+P0039,Home Item 39,Home & Kitchen,9,746.06
+P0081,Furniture Item 81,Furniture,9,590.6
+P0125,Sports Item 125,Sports,8,528.99

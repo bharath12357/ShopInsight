@@ -1,0 +1,12 @@
+customers: 1200 rows, missing=10, duplicates=0
+orders: 2515 rows, missing=331, duplicates=15
+products: 200 rows, missing=0, duplicates=0
+order_items: 6079 rows, missing=0, duplicates=0
+payments: 2500 rows, missing=0, duplicates=0
+reviews: 1950 rows, missing=0, duplicates=0
+sellers: 50 rows, missing=0, duplicates=0
+product_categories: 12 rows, missing=0, duplicates=0
+invalid items removed: 5
+price outliers (>10x product median) corrected to median: 3
+IQR upper fence price: 221.22 (informational)
+master_sales rows: 6074

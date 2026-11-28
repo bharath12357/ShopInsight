@@ -1,0 +1,221 @@
+product_id,product_name,category_id,seller_id,list_price,weight_g,category_name
+P0001,Nexa Monitor Max 826,1,S041,1269.0,5440,Electronics
+P0002,Nexa Jeans Pro 579,2,S022,679.0,345,Fashion
+P0003,Urban Air Fryer Pro 794,3,S041,449.0,2329,Home & Kitchen
+P0004,Nexa Shampoo Combo Lite 128,4,S038,1319.0,806,Beauty & Personal Care
+P0005,Zenix Fountain Pen Lite 378,5,S014,319.0,5611,Books & Stationery
+P0006,Zenix Dumbbell Set Pro 116,6,S012,319.0,4091,Sports & Fitness
+P0007,Terra Doll House Pro 743,7,S031,249.0,862,Toys & Games
+P0008,Urban Green Tea S 568,8,S008,119.0,1775,Grocery & Gourmet
+P0009,Orbit Phone Case X 476,9,S034,1859.0,2637,Mobile Accessories
+P0010,Urban Wardrobe Pro 696,10,S027,7649.0,6837,Furniture
+P0011,Swift Immunity Kit X 642,11,S018,269.0,5778,Health & Wellness
+P0012,Terra Tyre Inflator Lite 341,12,S026,329.0,1481,Automotive
+P0013,Pioneer Bluetooth Speaker Lite 841,1,S010,1149.0,1002,Electronics
+P0014,Nexa Kurta Pro 585,2,S031,689.0,205,Fashion
+P0015,Lumen Water Bottle X 385,3,S014,1129.0,2999,Home & Kitchen
+P0016,Bharat Hair Dryer Lite 677,4,S005,949.0,3461,Beauty & Personal Care
+P0017,Pioneer Marker Pack X 189,5,S030,659.0,3509,Books & Stationery
+P0018,Lumen Resistance Bands X 764,6,S016,439.0,876,Sports & Fitness
+P0019,Orbit Puzzle Set Lite 339,7,S016,329.0,2082,Toys & Games
+P0020,Pioneer Honey Jar Lite 490,8,S019,99.0,2326,Grocery & Gourmet
+P0021,Lumen Fast Charger Max 581,9,S016,689.0,4616,Mobile Accessories
+P0022,Kiwi Study Table X 131,10,S007,5689.0,9262,Furniture
+P0023,Kiwi Weighing Scale Plus 175,11,S034,259.0,2487,Health & Wellness
+P0024,Kiwi Bike Cover X 937,12,S011,1189.0,5680,Automotive
+P0025,Aurora Webcam Pro 614,1,S009,1589.0,3194,Electronics
+P0026,Swift Sunglasses Pro 748,2,S016,1069.0,599,Fashion
+P0027,Orbit Storage Box X 785,3,S041,939.0,5770,Home & Kitchen
+P0028,Aurora Perfume Max 763,4,S019,1489.0,2349,Beauty & Personal Care
+P0029,Aurora Novel Collection Plus 986,5,S009,289.0,5277,Books & Stationery
+P0030,Kiwi Football Plus 129,6,S018,2409.0,4141,Sports & Fitness
+P0031,Nexa RC Car Pro 371,7,S008,619.0,4685,Toys & Games
+P0032,Terra Olive Oil S 121,8,S014,189.0,4020,Grocery & Gourmet
+P0033,Urban Phone Case S 798,9,S005,479.0,112,Mobile Accessories
+P0034,Zenix Shoe Rack Plus 981,10,S041,1819.0,17677,Furniture
+P0035,Aurora Weighing Scale S 727,11,S033,1609.0,4208,Health & Wellness
+P0036,Veda Tyre Inflator Plus 177,12,S032,769.0,5118,Automotive
+P0037,Veda Soundbar X 649,1,S011,2959.0,2796,Electronics
+P0038,Orbit Sneakers Pro 792,2,S025,359.0,1166,Fashion
+P0039,Urban Cookware Set Lite 950,3,S009,389.0,2700,Home & Kitchen
+P0040,Swift Perfume Plus 721,4,S016,1169.0,2471,Beauty & Personal Care
+P0041,Kiwi Novel Collection X 649,5,S016,319.0,5698,Books & Stationery
+P0042,Kiwi Skipping Rope Pro 368,6,S032,4189.0,2556,Sports & Fitness
+P0043,Veda Puzzle Set Plus 686,7,S016,449.0,3215,Toys & Games
+P0044,Kiwi Coffee Beans Plus 826,8,S035,209.0,4441,Grocery & Gourmet
+P0045,Bharat Fast Charger Plus 852,9,S011,469.0,3426,Mobile Accessories
+P0046,Pioneer Shoe Rack Lite 159,10,S010,6419.0,23310,Furniture
+P0047,Bharat Thermometer X 207,11,S032,309.0,4641,Health & Wellness
+P0048,Orbit Helmet Max 932,12,S010,649.0,3874,Automotive
+P0049,Urban Monitor S 989,1,S016,1089.0,3057,Electronics
+P0050,Urban Sneakers Pro 851,2,S040,899.0,4551,Fashion
+P0051,Swift Mixer Grinder Plus 309,3,S014,659.0,162,Home & Kitchen
+P0052,Aurora Sunscreen S 867,4,S016,349.0,3854,Beauty & Personal Care
+P0053,Orbit Study Guide S 404,5,S040,249.0,2269,Books & Stationery
+P0054,Veda Cricket Bat Plus 208,6,S016,409.0,5113,Sports & Fitness
+P0055,Swift Art Kit Plus 667,7,S018,259.0,3679,Toys & Games
+P0056,Swift Protein Bar Pack Lite 228,8,S044,279.0,3622,Grocery & Gourmet
+P0057,Lumen Screen Guard S 529,9,S033,339.0,519,Mobile Accessories
+P0058,Aurora Shoe Rack Max 684,10,S033,8379.0,18380,Furniture
+P0059,Swift Weighing Scale Plus 411,11,S018,229.0,5260,Health & Wellness
+P0060,Swift Dash Camera S 317,12,S041,679.0,2516,Automotive
+P0061,Urban Monitor Lite 133,1,S034,1109.0,4595,Electronics
+P0062,Orbit T-Shirt S 765,2,S038,1349.0,4457,Fashion
+P0063,Urban Mixer Grinder S 562,3,S014,549.0,3694,Home & Kitchen
+P0064,Orbit Trimmer S 571,4,S016,2909.0,2140,Beauty & Personal Care
+P0065,Veda Marker Pack S 268,5,S016,689.0,3238,Books & Stationery
+P0066,Swift Treadmill Belt Max 580,6,S016,2689.0,889,Sports & Fitness
+P0067,Urban Art Kit Lite 546,7,S018,709.0,3364,Toys & Games
+P0068,Zenix Coffee Beans Plus 891,8,S016,159.0,2112,Grocery & Gourmet
+P0069,Pioneer Selfie Stick Max 311,9,S014,219.0,228,Mobile Accessories
+P0070,Nexa Study Table Lite 259,10,S017,10969.0,8041,Furniture
+P0071,Terra Massager S 994,11,S024,409.0,2864,Health & Wellness
+P0072,Bharat Dash Camera Pro 484,12,S043,649.0,3945,Automotive
+P0073,Orbit Bluetooth Speaker Lite 136,1,S005,919.0,4757,Electronics
+P0074,Nexa Sunglasses Pro 671,2,S016,1869.0,2356,Fashion
+P0075,Bharat Water Bottle Pro 101,3,S016,1219.0,1707,Home & Kitchen
+P0076,Urban Trimmer Max 595,4,S019,179.0,4701,Beauty & Personal Care
+P0077,Terra Planner Max 305,5,S009,469.0,5194,Books & Stationery
+P0078,Orbit Resistance Bands Pro 386,6,S009,679.0,898,Sports & Fitness
+P0079,Orbit Puzzle Set Max 317,7,S028,2329.0,1741,Toys & Games
+P0080,Terra Protein Bar Pack Pro 906,8,S027,119.0,4655,Grocery & Gourmet
+P0081,Terra Selfie Stick Pro 425,9,S016,189.0,1834,Mobile Accessories
+P0082,Bharat Sofa Cushion Set Lite 840,10,S033,4259.0,6030,Furniture
+P0083,Terra Weighing Scale Lite 763,11,S031,609.0,4676,Health & Wellness
+P0084,Aurora Car Vacuum Lite 814,12,S026,369.0,3083,Automotive
+P0085,Pioneer Bluetooth Speaker Plus 906,1,S026,6209.0,4351,Electronics
+P0086,Zenix Jeans Lite 408,2,S038,309.0,4008,Fashion
+P0087,Terra Air Fryer Plus 649,3,S033,319.0,4597,Home & Kitchen
+P0088,Veda Sunscreen S 234,4,S016,589.0,2562,Beauty & Personal Care
+P0089,Swift Notebook Set X 899,5,S012,159.0,1651,Books & Stationery
+P0090,Bharat Skipping Rope S 984,6,S016,789.0,5482,Sports & Fitness
+P0091,Pioneer Puzzle Set Pro 766,7,S008,1349.0,5178,Toys & Games
+P0092,Lumen Dry Fruit Box Lite 487,8,S038,149.0,4482,Grocery & Gourmet
+P0093,Kiwi USB Cable Plus 386,9,S016,259.0,1794,Mobile Accessories
+P0094,Bharat Bookshelf Max 791,10,S033,7679.0,7408,Furniture
+P0095,Kiwi Immunity Kit Max 350,11,S004,1009.0,2771,Health & Wellness
+P0096,Nexa Car Vacuum Max 180,12,S016,3389.0,5759,Automotive
+P0097,Nexa Laptop Lite 888,1,S009,7639.0,3564,Electronics
+P0098,Zenix Watch Lite 299,2,S010,459.0,3353,Fashion
+P0099,Aurora Dinner Set Max 625,3,S033,799.0,737,Home & Kitchen
+P0100,Lumen Face Wash Lite 642,4,S016,229.0,5653,Beauty & Personal Care
+P0101,Zenix Novel Collection Lite 320,5,S014,229.0,4342,Books & Stationery
+P0102,Bharat Cricket Bat Pro 132,6,S022,909.0,5644,Sports & Fitness
+P0103,Pioneer Puzzle Set X 490,7,S010,409.0,5019,Toys & Games
+P0104,Swift Protein Bar Pack Plus 962,8,S016,139.0,1309,Grocery & Gourmet
+P0105,Terra Screen Guard Pro 518,9,S033,379.0,923,Mobile Accessories
+P0106,Lumen Bookshelf Max 854,10,S035,7149.0,7974,Furniture
+P0107,Kiwi Thermometer Pro 775,11,S001,589.0,1780,Health & Wellness
+P0108,Kiwi Tyre Inflator S 352,12,S029,479.0,1742,Automotive
+P0109,Urban Power Bank Pro 928,1,S019,1109.0,3976,Electronics
+P0110,Kiwi Jacket S 572,2,S018,649.0,2108,Fashion
+P0111,Nexa Storage Box X 773,3,S016,1529.0,2218,Home & Kitchen
+P0112,Swift Sunscreen X 454,4,S016,449.0,2466,Beauty & Personal Care
+P0113,Bharat Study Guide Max 407,5,S030,179.0,2003,Books & Stationery
+P0114,Orbit Treadmill Belt Plus 374,6,S014,409.0,197,Sports & Fitness
+P0115,Terra Doll House Lite 216,7,S012,329.0,2944,Toys & Games
+P0116,Terra Coffee Beans Plus 590,8,S016,149.0,4232,Grocery & Gourmet
+P0117,Orbit Selfie Stick Plus 459,9,S017,319.0,5777,Mobile Accessories
+P0118,Kiwi Study Table S 861,10,S016,1849.0,26203,Furniture
+P0119,Lumen BP Monitor Max 920,11,S033,559.0,5980,Health & Wellness
+P0120,Lumen Car Vacuum Max 662,12,S026,1769.0,2782,Automotive
+P0121,Pioneer Gaming Mouse Lite 296,1,S035,2629.0,311,Electronics
+P0122,Pioneer Jeans S 310,2,S012,629.0,898,Fashion
+P0123,Swift Cookware Set Pro 480,3,S038,2199.0,1556,Home & Kitchen
+P0124,Nexa Hair Dryer Plus 506,4,S021,179.0,742,Beauty & Personal Care
+P0125,Nexa Planner X 686,5,S018,179.0,1977,Books & Stationery
+P0126,Nexa Dumbbell Set Max 288,6,S035,809.0,384,Sports & Fitness
+P0127,Swift RC Car Max 389,7,S038,1879.0,1663,Toys & Games
+P0128,Aurora Coffee Beans Pro 392,8,S017,199.0,988,Grocery & Gourmet
+P0129,Terra Car Mount Pro 131,9,S035,309.0,465,Mobile Accessories
+P0130,Terra Sofa Cushion Set Plus 508,10,S033,4719.0,25299,Furniture
+P0131,Bharat Thermometer Plus 774,11,S009,3069.0,3920,Health & Wellness
+P0132,Lumen Helmet Pro 403,12,S009,1509.0,1123,Automotive
+P0133,Swift Tablet Lite 503,1,S013,1679.0,2770,Electronics
+P0134,Bharat Kurta Plus 950,2,S032,369.0,1791,Fashion
+P0135,Urban Mixer Grinder Plus 144,3,S035,339.0,1610,Home & Kitchen
+P0136,Lumen Trimmer Plus 241,4,S031,1089.0,2361,Beauty & Personal Care
+P0137,Terra Notebook Set Max 100,5,S019,119.0,5051,Books & Stationery
+P0138,Terra Treadmill Belt Max 855,6,S031,609.0,5618,Sports & Fitness
+P0139,Zenix Board Game S 189,7,S016,229.0,3937,Toys & Games
+P0140,Terra Protein Bar Pack Max 319,8,S038,439.0,407,Grocery & Gourmet
+P0141,Zenix Selfie Stick X 189,9,S033,379.0,1259,Mobile Accessories
+P0142,Terra Office Chair X 722,10,S042,4619.0,17677,Furniture
+P0143,Aurora Thermometer S 824,11,S016,569.0,1795,Health & Wellness
+P0144,Swift Helmet Max 814,12,S038,629.0,3541,Automotive
+P0145,Zenix Webcam Plus 422,1,S016,1749.0,4828,Electronics
+P0146,Swift Sunglasses Lite 343,2,S016,1319.0,2750,Fashion
+P0147,Swift Air Fryer Pro 440,3,S024,1409.0,5190,Home & Kitchen
+P0148,Bharat Sunscreen X 578,4,S005,199.0,1603,Beauty & Personal Care
+P0149,Kiwi Marker Pack S 452,5,S024,269.0,5619,Books & Stationery
+P0150,Orbit Yoga Mat Pro 401,6,S035,309.0,4481,Sports & Fitness
+P0151,Swift Board Game S 890,7,S020,1269.0,2653,Toys & Games
+P0152,Lumen Green Tea Plus 316,8,S038,109.0,5795,Grocery & Gourmet
+P0153,Veda USB Cable Pro 190,9,S016,609.0,4398,Mobile Accessories
+P0154,Kiwi Wardrobe Max 214,10,S016,2109.0,14858,Furniture
+P0155,Orbit Immunity Kit Pro 121,11,S016,389.0,3789,Health & Wellness
+P0156,Orbit Helmet Plus 222,12,S011,4379.0,317,Automotive
+P0157,Urban Power Bank Lite 187,1,S030,4479.0,1531,Electronics
+P0158,Zenix Watch S 894,2,S045,399.0,3834,Fashion
+P0159,Urban Storage Box Plus 136,3,S036,429.0,1920,Home & Kitchen
+P0160,Swift Shampoo Combo Pro 354,4,S025,1429.0,434,Beauty & Personal Care
+P0161,Orbit Novel Collection X 500,5,S043,269.0,3120,Books & Stationery
+P0162,Nexa Dumbbell Set Pro 705,6,S042,1009.0,5214,Sports & Fitness
+P0163,Kiwi Building Blocks S 815,7,S020,569.0,2672,Toys & Games
+P0164,Orbit Protein Bar Pack Max 875,8,S034,89.0,4020,Grocery & Gourmet
+P0165,Orbit USB Cable Lite 936,9,S013,709.0,1753,Mobile Accessories
+P0166,Swift Bookshelf Plus 697,10,S005,1789.0,28340,Furniture
+P0167,Aurora BP Monitor Pro 611,11,S028,559.0,3084,Health & Wellness
+P0168,Lumen Tyre Inflator S 661,12,S042,779.0,5697,Automotive
+P0169,Terra Power Bank Lite 792,1,S017,1449.0,1111,Electronics
+P0170,Orbit Sunglasses Lite 790,2,S020,1629.0,4353,Fashion
+P0171,Veda Bedsheet Set Pro 556,3,S005,1029.0,5536,Home & Kitchen
+P0172,Urban Sunscreen Plus 316,4,S039,199.0,1429,Beauty & Personal Care
+P0173,Nexa Novel Collection X 154,5,S037,359.0,2779,Books & Stationery
+P0174,Kiwi Treadmill Belt Plus 371,6,S016,1529.0,2138,Sports & Fitness
+P0175,Kiwi Doll House Max 554,7,S012,329.0,2150,Toys & Games
+P0176,Aurora Protein Bar Pack Plus 201,8,S016,199.0,4503,Grocery & Gourmet
+P0177,Nexa Screen Guard Lite 893,9,S009,689.0,4742,Mobile Accessories
+P0178,Urban Bookshelf Lite 323,10,S020,6199.0,12016,Furniture
+P0179,Bharat Weighing Scale Plus 772,11,S011,1029.0,2090,Health & Wellness
+P0180,Pioneer Dash Camera Max 408,12,S016,2819.0,2400,Automotive
+P0181,Terra Power Bank S 312,1,S045,1869.0,220,Electronics
+P0182,Terra Kurta Plus 496,2,S002,449.0,5347,Fashion
+P0183,Veda Water Bottle Max 544,3,S013,669.0,5937,Home & Kitchen
+P0184,Aurora Hair Dryer X 161,4,S016,229.0,5099,Beauty & Personal Care
+P0185,Orbit Fountain Pen X 645,5,S012,269.0,1355,Books & Stationery
+P0186,Bharat Treadmill Belt Pro 665,6,S011,789.0,5699,Sports & Fitness
+P0187,Bharat Doll House S 337,7,S016,499.0,2567,Toys & Games
+P0188,Bharat Protein Bar Pack S 604,8,S033,299.0,1646,Grocery & Gourmet
+P0189,Veda USB Cable X 850,9,S013,169.0,1794,Mobile Accessories
+P0190,Zenix Wardrobe Plus 755,10,S011,4949.0,25058,Furniture
+P0191,Bharat BP Monitor Plus 468,11,S016,239.0,874,Health & Wellness
+P0192,Swift Tyre Inflator Max 318,12,S018,2429.0,3541,Automotive
+P0193,Aurora Smartwatch Lite 266,1,S016,7319.0,3270,Electronics
+P0194,Lumen Jacket Lite 206,2,S037,569.0,1587,Fashion
+P0195,Kiwi Water Bottle Lite 131,3,S037,749.0,2404,Home & Kitchen
+P0196,Swift Hair Dryer S 165,4,S033,1019.0,1427,Beauty & Personal Care
+P0197,Kiwi Notebook Set Pro 801,5,S033,279.0,1188,Books & Stationery
+P0198,Veda Yoga Mat X 244,6,S021,1299.0,4516,Sports & Fitness
+P0199,Veda Puzzle Set S 455,7,S022,249.0,2944,Toys & Games
+P0200,Orbit Honey Jar Lite 402,8,S016,89.0,4787,Grocery & Gourmet
+P0201,Pioneer Screen Guard Plus 526,9,S035,679.0,656,Mobile Accessories
+P0202,Nexa Sofa Cushion Set Max 648,10,S027,4289.0,29479,Furniture
+P0203,Nexa Thermometer S 845,11,S005,649.0,3664,Health & Wellness
+P0204,Urban Seat Cover Max 835,12,S033,659.0,5201,Automotive
+P0205,Veda Smartwatch Plus 879,1,S014,1559.0,4810,Electronics
+P0206,Bharat Kurta Pro 406,2,S019,1889.0,5754,Fashion
+P0207,Aurora Water Bottle Pro 675,3,S009,2219.0,5830,Home & Kitchen
+P0208,Veda Hair Dryer S 252,4,S007,219.0,5425,Beauty & Personal Care
+P0209,Bharat Notebook Set Max 164,5,S034,579.0,4430,Books & Stationery
+P0210,Veda Yoga Mat Plus 467,6,S016,1879.0,5302,Sports & Fitness
+P0211,Bharat RC Car Pro 252,7,S016,319.0,4813,Toys & Games
+P0212,Terra Coffee Beans X 680,8,S031,159.0,5149,Grocery & Gourmet
+P0213,Kiwi Selfie Stick Pro 365,9,S028,219.0,2715,Mobile Accessories
+P0214,Kiwi Wardrobe Pro 394,10,S016,3219.0,22032,Furniture
+P0215,Urban Vitamin Pack S 299,11,S021,309.0,5768,Health & Wellness
+P0216,Urban Car Vacuum Plus 748,12,S006,449.0,5573,Automotive
+P0217,Pioneer Webcam X 532,1,S011,1099.0,3117,Electronics
+P0218,Urban Kurta Lite 229,2,S003,739.0,643,Fashion
+P0219,Bharat Bedsheet Set S 238,3,S016,469.0,2420,Home & Kitchen
+P0220,Kiwi Trimmer X 237,4,S045,509.0,1445,Beauty & Personal Care

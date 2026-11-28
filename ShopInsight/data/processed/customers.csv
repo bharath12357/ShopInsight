@@ -1,0 +1,1201 @@
+customer_id,customer_name,customer_city,customer_state
+C00001,Customer 1,Salvador,BA
+C00002,Customer 2,Rio de Janeiro,RJ
+C00003,Customer 3,Recife,PE
+C00004,Customer 4,Curitiba,PR
+C00005,Customer 5,Sao Paulo,SP
+C00006,Customer 6,Manaus,AM
+C00007,Customer 7,Porto Alegre,RS
+C00008,Customer 8,Salvador,BA
+C00009,Customer 9,Sao Paulo,SP
+C00010,Customer 10,Rio de Janeiro,RJ
+C00011,Customer 11,Rio de Janeiro,RJ
+C00012,Customer 12,Campinas,SP
+C00013,Customer 13,Curitiba,PR
+C00014,Customer 14,Salvador,BA
+C00015,Customer 15,Rio de Janeiro,RJ
+C00016,Customer 16,Sao Paulo,SP
+C00017,Customer 17,Belo Horizonte,MG
+C00018,Customer 18,Sao Paulo,SP
+C00019,Customer 19,Salvador,BA
+C00020,Customer 20,Brasilia,DF
+C00021,Customer 21,Porto Alegre,RS
+C00022,Customer 22,Rio de Janeiro,RJ
+C00023,Customer 23,Manaus,AM
+C00024,Customer 24,Fortaleza,CE
+C00025,Customer 25,Salvador,BA
+C00026,Customer 26,Sao Paulo,SP
+C00027,Customer 27,Rio de Janeiro,RJ
+C00028,Customer 28,Sao Paulo,SP
+C00029,Customer 29,Sao Paulo,SP
+C00030,Customer 30,Curitiba,PR
+C00031,Customer 31,Porto Alegre,RS
+C00032,Customer 32,Manaus,AM
+C00033,Customer 33,Rio de Janeiro,RJ
+C00034,Customer 34,Rio de Janeiro,RJ
+C00035,Customer 35,Rio de Janeiro,RJ
+C00036,Customer 36,Sao Paulo,SP
+C00037,Customer 37,Sao Paulo,SP
+C00038,Customer 38,Rio de Janeiro,RJ
+C00039,Customer 39,Sao Paulo,SP
+C00040,Customer 40,Curitiba,PR
+C00041,Customer 41,Rio de Janeiro,RJ
+C00042,Customer 42,Recife,PE
+C00043,Customer 43,Curitiba,PR
+C00044,Customer 44,Rio de Janeiro,RJ
+C00045,Customer 45,Recife,PE
+C00046,Customer 46,Salvador,BA
+C00047,Customer 47,Rio de Janeiro,RJ
+C00048,Customer 48,Sao Paulo,SP
+C00049,Customer 49,Curitiba,PR
+C00050,Customer 50,Sao Paulo,SP
+C00051,Customer 51,Sao Paulo,SP
+C00052,Customer 52,Sao Paulo,SP
+C00053,Customer 53,Salvador,BA
+C00054,Customer 54,Curitiba,PR
+C00055,Customer 55,Curitiba,PR
+C00056,Customer 56,Salvador,BA
+C00057,Customer 57,Rio de Janeiro,RJ
+C00058,Customer 58,Belo Horizonte,MG
+C00059,Customer 59,Sao Paulo,SP
+C00060,Customer 60,Sao Paulo,SP
+C00061,Customer 61,Curitiba,PR
+C00062,Customer 62,Rio de Janeiro,RJ
+C00063,Customer 63,Belo Horizonte,MG
+C00064,Customer 64,Porto Alegre,RS
+C00065,Customer 65,Brasilia,DF
+C00066,Customer 66,Belo Horizonte,MG
+C00067,Customer 67,Belo Horizonte,MG
+C00068,Customer 68,Rio de Janeiro,RJ
+C00069,Customer 69,Sao Paulo,SP
+C00070,Customer 70,Rio de Janeiro,RJ
+C00071,Customer 71,Sao Paulo,SP
+C00072,Customer 72,Rio de Janeiro,RJ
+C00073,Customer 73,Recife,PE
+C00074,Customer 74,Sao Paulo,SP
+C00075,Customer 75,Sao Paulo,SP
+C00076,Customer 76,Sao Paulo,SP
+C00077,Customer 77,Sao Paulo,SP
+C00078,Customer 78,Curitiba,PR
+C00079,Customer 79,Belo Horizonte,MG
+C00080,Customer 80,Salvador,BA
+C00081,Customer 81,Curitiba,PR
+C00082,Customer 82,Rio de Janeiro,RJ
+C00083,Customer 83,Salvador,BA
+C00084,Customer 84,Sao Paulo,SP
+C00085,Customer 85,Sao Paulo,SP
+C00086,Customer 86,Sao Paulo,SP
+C00087,Customer 87,Porto Alegre,RS
+C00088,Customer 88,Rio de Janeiro,RJ
+C00089,Customer 89,Sao Paulo,SP
+C00090,Customer 90,Belo Horizonte,MG
+C00091,Customer 91,Sao Paulo,SP
+C00092,Customer 92,Curitiba,PR
+C00093,Customer 93,Rio de Janeiro,RJ
+C00094,Customer 94,Rio de Janeiro,RJ
+C00095,Customer 95,Rio de Janeiro,RJ
+C00096,Customer 96,Brasilia,DF
+C00097,Customer 97,Rio de Janeiro,RJ
+C00098,Customer 98,Sao Paulo,SP
+C00099,Customer 99,Sao Paulo,SP
+C00100,Customer 100,Manaus,AM
+C00101,Customer 101,Fortaleza,CE
+C00102,Customer 102,Curitiba,PR
+C00103,Customer 103,Sao Paulo,SP
+C00104,Customer 104,Manaus,AM
+C00105,Customer 105,Salvador,BA
+C00106,Customer 106,Porto Alegre,RS
+C00107,Customer 107,Rio de Janeiro,RJ
+C00108,Customer 108,Sao Paulo,SP
+C00109,Customer 109,Sao Paulo,SP
+C00110,Customer 110,Fortaleza,CE
+C00111,Customer 111,Rio de Janeiro,RJ
+C00112,Customer 112,Sao Paulo,SP
+C00113,Customer 113,Rio de Janeiro,RJ
+C00114,Customer 114,Brasilia,DF
+C00115,Customer 115,Sao Paulo,SP
+C00116,Customer 116,Recife,PE
+C00117,Customer 117,Porto Alegre,RS
+C00118,Customer 118,Porto Alegre,RS
+C00119,Customer 119,Rio de Janeiro,RJ
+C00120,Customer 120,Brasilia,DF
+C00121,Customer 121,Brasilia,DF
+C00122,Customer 122,Curitiba,PR
+C00123,Customer 123,Sao Paulo,SP
+C00124,Customer 124,Rio de Janeiro,RJ
+C00125,Customer 125,Sao Paulo,SP
+C00126,Customer 126,Belo Horizonte,MG
+C00127,Customer 127,Rio de Janeiro,RJ
+C00128,Customer 128,Sao Paulo,SP
+C00129,Customer 129,Sao Paulo,SP
+C00130,Customer 130,Brasilia,DF
+C00131,Customer 131,Sao Paulo,SP
+C00132,Customer 132,Campinas,SP
+C00133,Customer 133,Brasilia,DF
+C00134,Customer 134,Rio de Janeiro,RJ
+C00135,Customer 135,Brasilia,DF
+C00136,Customer 136,Sao Paulo,SP
+C00137,Customer 137,Campinas,SP
+C00138,Customer 138,Belo Horizonte,MG
+C00139,Customer 139,Salvador,BA
+C00140,Customer 140,Sao Paulo,SP
+C00141,Customer 141,Belo Horizonte,MG
+C00142,Customer 142,Belo Horizonte,MG
+C00143,Customer 143,Campinas,SP
+C00144,Customer 144,Brasilia,DF
+C00145,Customer 145,Rio de Janeiro,RJ
+C00146,Customer 146,Sao Paulo,SP
+C00147,Customer 147,Rio de Janeiro,RJ
+C00148,Customer 148,Belo Horizonte,MG
+C00149,Customer 149,Rio de Janeiro,RJ
+C00150,Customer 150,Sao Paulo,SP
+C00151,Customer 151,Salvador,BA
+C00152,Customer 152,Fortaleza,CE
+C00153,Customer 153,Sao Paulo,SP
+C00154,Customer 154,Belo Horizonte,MG
+C00155,Customer 155,Sao Paulo,SP
+C00156,Customer 156,Curitiba,PR
+C00157,Customer 157,Sao Paulo,SP
+C00158,Customer 158,Curitiba,PR
+C00159,Customer 159,Porto Alegre,RS
+C00160,Customer 160,Porto Alegre,RS
+C00161,Customer 161,Sao Paulo,SP
+C00162,Customer 162,Fortaleza,CE
+C00163,Customer 163,Sao Paulo,SP
+C00164,Customer 164,Sao Paulo,SP
+C00165,Customer 165,Belo Horizonte,MG
+C00166,Customer 166,Rio de Janeiro,RJ
+C00167,Customer 167,Salvador,BA
+C00168,Customer 168,Salvador,BA
+C00169,Customer 169,Rio de Janeiro,RJ
+C00170,Customer 170,Campinas,SP
+C00171,Customer 171,Sao Paulo,SP
+C00172,Customer 172,Belo Horizonte,MG
+C00173,Customer 173,Sao Paulo,SP
+C00174,Customer 174,Campinas,SP
+C00175,Customer 175,Sao Paulo,SP
+C00176,Customer 176,Sao Paulo,SP
+C00177,Customer 177,Rio de Janeiro,RJ
+C00178,Customer 178,Goiania,GO
+C00179,Customer 179,Fortaleza,CE
+C00180,Customer 180,Porto Alegre,RS
+C00181,Customer 181,Fortaleza,CE
+C00182,Customer 182,Fortaleza,CE
+C00183,Customer 183,Belo Horizonte,MG
+C00184,Customer 184,Rio de Janeiro,RJ
+C00185,Customer 185,Salvador,BA
+C00186,Customer 186,Curitiba,PR
+C00187,Customer 187,Rio de Janeiro,RJ
+C00188,Customer 188,Sao Paulo,SP
+C00189,Customer 189,Porto Alegre,RS
+C00190,Customer 190,Sao Paulo,SP
+C00191,Customer 191,Campinas,SP
+C00192,Customer 192,Sao Paulo,SP
+C00193,Customer 193,Sao Paulo,SP
+C00194,Customer 194,Recife,PE
+C00195,Customer 195,Sao Paulo,SP
+C00196,Customer 196,Sao Paulo,SP
+C00197,Customer 197,Brasilia,DF
+C00198,Customer 198,Recife,PE
+C00199,Customer 199,Sao Paulo,SP
+C00200,Customer 200,Rio de Janeiro,RJ
+C00201,Customer 201,Salvador,BA
+C00202,Customer 202,Manaus,AM
+C00203,Customer 203,Belo Horizonte,MG
+C00204,Customer 204,Sao Paulo,SP
+C00205,Customer 205,Sao Paulo,SP
+C00206,Customer 206,Sao Paulo,SP
+C00207,Customer 207,Sao Paulo,SP
+C00208,Customer 208,Curitiba,PR
+C00209,Customer 209,Sao Paulo,SP
+C00210,Customer 210,Belo Horizonte,MG
+C00211,Customer 211,Curitiba,PR
+C00212,Customer 212,Brasilia,DF
+C00213,Customer 213,Sao Paulo,SP
+C00214,Customer 214,Salvador,BA
+C00215,Customer 215,Porto Alegre,RS
+C00216,Customer 216,Porto Alegre,RS
+C00217,Customer 217,Sao Paulo,SP
+C00218,Customer 218,Sao Paulo,SP
+C00219,Customer 219,Campinas,SP
+C00220,Customer 220,Rio de Janeiro,RJ
+C00221,Customer 221,Rio de Janeiro,RJ
+C00222,Customer 222,Belo Horizonte,MG
+C00223,Customer 223,Curitiba,PR
+C00224,Customer 224,Campinas,SP
+C00225,Customer 225,Sao Paulo,SP
+C00226,Customer 226,Campinas,SP
+C00227,Customer 227,Sao Paulo,SP
+C00228,Customer 228,Belo Horizonte,MG
+C00229,Customer 229,Brasilia,DF
+C00230,Customer 230,Sao Paulo,SP
+C00231,Customer 231,Sao Paulo,SP
+C00232,Customer 232,Rio de Janeiro,RJ
+C00233,Customer 233,Manaus,AM
+C00234,Customer 234,Brasilia,DF
+C00235,Customer 235,Campinas,SP
+C00236,Customer 236,Salvador,BA
+C00237,Customer 237,Rio de Janeiro,RJ
+C00238,Customer 238,Salvador,BA
+C00239,Customer 239,Sao Paulo,SP
+C00240,Customer 240,Sao Paulo,SP
+C00241,Customer 241,Salvador,BA
+C00242,Customer 242,Salvador,BA
+C00243,Customer 243,Sao Paulo,SP
+C00244,Customer 244,Belo Horizonte,MG
+C00245,Customer 245,Brasilia,DF
+C00246,Customer 246,Recife,PE
+C00247,Customer 247,Brasilia,DF
+C00248,Customer 248,Rio de Janeiro,RJ
+C00249,Customer 249,Rio de Janeiro,RJ
+C00250,Customer 250,Rio de Janeiro,RJ
+C00251,Customer 251,Curitiba,PR
+C00252,Customer 252,Recife,PE
+C00253,Customer 253,Rio de Janeiro,RJ
+C00254,Customer 254,Sao Paulo,SP
+C00255,Customer 255,Sao Paulo,SP
+C00256,Customer 256,Porto Alegre,RS
+C00257,Customer 257,Salvador,BA
+C00258,Customer 258,Sao Paulo,SP
+C00259,Customer 259,Sao Paulo,SP
+C00260,Customer 260,Brasilia,DF
+C00261,Customer 261,Sao Paulo,SP
+C00262,Customer 262,Salvador,BA
+C00263,Customer 263,Rio de Janeiro,RJ
+C00264,Customer 264,Sao Paulo,SP
+C00265,Customer 265,Campinas,SP
+C00266,Customer 266,Sao Paulo,SP
+C00267,Customer 267,Sao Paulo,SP
+C00268,Customer 268,Sao Paulo,SP
+C00269,Customer 269,Sao Paulo,SP
+C00270,Customer 270,Sao Paulo,SP
+C00271,Customer 271,Sao Paulo,SP
+C00272,Customer 272,Sao Paulo,SP
+C00273,Customer 273,Sao Paulo,SP
+C00274,Customer 274,Brasilia,DF
+C00275,Customer 275,Curitiba,PR
+C00276,Customer 276,Rio de Janeiro,RJ
+C00277,Customer 277,Rio de Janeiro,RJ
+C00278,Customer 278,Belo Horizonte,MG
+C00279,Customer 279,Recife,PE
+C00280,Customer 280,Recife,PE
+C00281,Customer 281,Sao Paulo,SP
+C00282,Customer 282,Sao Paulo,SP
+C00283,Customer 283,Sao Paulo,SP
+C00284,Customer 284,Sao Paulo,SP
+C00285,Customer 285,Brasilia,DF
+C00286,Customer 286,Rio de Janeiro,RJ
+C00287,Customer 287,Sao Paulo,SP
+C00288,Customer 288,Rio de Janeiro,RJ
+C00289,Customer 289,Belo Horizonte,MG
+C00290,Customer 290,Sao Paulo,SP
+C00291,Customer 291,Unknown,PE
+C00292,Customer 292,Sao Paulo,SP
+C00293,Customer 293,Campinas,SP
+C00294,Customer 294,Sao Paulo,SP
+C00295,Customer 295,Recife,PE
+C00296,Customer 296,Fortaleza,CE
+C00297,Customer 297,Manaus,AM
+C00298,Customer 298,Salvador,BA
+C00299,Customer 299,Salvador,BA
+C00300,Customer 300,Curitiba,PR
+C00301,Customer 301,Salvador,BA
+C00302,Customer 302,Sao Paulo,SP
+C00303,Customer 303,Belo Horizonte,MG
+C00304,Customer 304,Belo Horizonte,MG
+C00305,Customer 305,Recife,PE
+C00306,Customer 306,Rio de Janeiro,RJ
+C00307,Customer 307,Rio de Janeiro,RJ
+C00308,Customer 308,Brasilia,DF
+C00309,Customer 309,Sao Paulo,SP
+C00310,Customer 310,Sao Paulo,SP
+C00311,Customer 311,Rio de Janeiro,RJ
+C00312,Customer 312,Rio de Janeiro,RJ
+C00313,Customer 313,Sao Paulo,SP
+C00314,Customer 314,Rio de Janeiro,RJ
+C00315,Customer 315,Rio de Janeiro,RJ
+C00316,Customer 316,Rio de Janeiro,RJ
+C00317,Customer 317,Rio de Janeiro,RJ
+C00318,Customer 318,Curitiba,PR
+C00319,Customer 319,Sao Paulo,SP
+C00320,Customer 320,Campinas,SP
+C00321,Customer 321,Fortaleza,CE
+C00322,Customer 322,Belo Horizonte,MG
+C00323,Customer 323,Rio de Janeiro,RJ
+C00324,Customer 324,Belo Horizonte,MG
+C00325,Customer 325,Recife,PE
+C00326,Customer 326,Curitiba,PR
+C00327,Customer 327,Salvador,BA
+C00328,Customer 328,Belo Horizonte,MG
+C00329,Customer 329,Brasilia,DF
+C00330,Customer 330,Sao Paulo,SP
+C00331,Customer 331,Porto Alegre,RS
+C00332,Customer 332,Sao Paulo,SP
+C00333,Customer 333,Curitiba,PR
+C00334,Customer 334,Recife,PE
+C00335,Customer 335,Sao Paulo,SP
+C00336,Customer 336,Brasilia,DF
+C00337,Customer 337,Sao Paulo,SP
+C00338,Customer 338,Porto Alegre,RS
+C00339,Customer 339,Sao Paulo,SP
+C00340,Customer 340,Campinas,SP
+C00341,Customer 341,Sao Paulo,SP
+C00342,Customer 342,Campinas,SP
+C00343,Customer 343,Salvador,BA
+C00344,Customer 344,Unknown,DF
+C00345,Customer 345,Salvador,BA
+C00346,Customer 346,Salvador,BA
+C00347,Customer 347,Campinas,SP
+C00348,Customer 348,Sao Paulo,SP
+C00349,Customer 349,Brasilia,DF
+C00350,Customer 350,Sao Paulo,SP
+C00351,Customer 351,Brasilia,DF
+C00352,Customer 352,Sao Paulo,SP
+C00353,Customer 353,Belo Horizonte,MG
+C00354,Customer 354,Brasilia,DF
+C00355,Customer 355,Rio de Janeiro,RJ
+C00356,Customer 356,Belo Horizonte,MG
+C00357,Customer 357,Porto Alegre,RS
+C00358,Customer 358,Salvador,BA
+C00359,Customer 359,Belo Horizonte,MG
+C00360,Customer 360,Brasilia,DF
+C00361,Customer 361,Unknown,SP
+C00362,Customer 362,Sao Paulo,SP
+C00363,Customer 363,Sao Paulo,SP
+C00364,Customer 364,Sao Paulo,SP
+C00365,Customer 365,Curitiba,PR
+C00366,Customer 366,Rio de Janeiro,RJ
+C00367,Customer 367,Salvador,BA
+C00368,Customer 368,Curitiba,PR
+C00369,Customer 369,Rio de Janeiro,RJ
+C00370,Customer 370,Fortaleza,CE
+C00371,Customer 371,Porto Alegre,RS
+C00372,Customer 372,Sao Paulo,SP
+C00373,Customer 373,Rio de Janeiro,RJ
+C00374,Customer 374,Rio de Janeiro,RJ
+C00375,Customer 375,Sao Paulo,SP
+C00376,Customer 376,Sao Paulo,SP
+C00377,Customer 377,Campinas,SP
+C00378,Customer 378,Rio de Janeiro,RJ
+C00379,Customer 379,Rio de Janeiro,RJ
+C00380,Customer 380,Porto Alegre,RS
+C00381,Customer 381,Belo Horizonte,MG
+C00382,Customer 382,Campinas,SP
+C00383,Customer 383,Salvador,BA
+C00384,Customer 384,Rio de Janeiro,RJ
+C00385,Customer 385,Rio de Janeiro,RJ
+C00386,Customer 386,Goiania,GO
+C00387,Customer 387,Porto Alegre,RS
+C00388,Customer 388,Campinas,SP
+C00389,Customer 389,Sao Paulo,SP
+C00390,Customer 390,Recife,PE
+C00391,Customer 391,Brasilia,DF
+C00392,Customer 392,Sao Paulo,SP
+C00393,Customer 393,Brasilia,DF
+C00394,Customer 394,Curitiba,PR
+C00395,Customer 395,Sao Paulo,SP
+C00396,Customer 396,Rio de Janeiro,RJ
+C00397,Customer 397,Salvador,BA
+C00398,Customer 398,Sao Paulo,SP
+C00399,Customer 399,Rio de Janeiro,RJ
+C00400,Customer 400,Rio de Janeiro,RJ
+C00401,Customer 401,Rio de Janeiro,RJ
+C00402,Customer 402,Fortaleza,CE
+C00403,Customer 403,Salvador,BA
+C00404,Customer 404,Sao Paulo,SP
+C00405,Customer 405,Goiania,GO
+C00406,Customer 406,Recife,PE
+C00407,Customer 407,Sao Paulo,SP
+C00408,Customer 408,Recife,PE
+C00409,Customer 409,Sao Paulo,SP
+C00410,Customer 410,Goiania,GO
+C00411,Customer 411,Curitiba,PR
+C00412,Customer 412,Curitiba,PR
+C00413,Customer 413,Sao Paulo,SP
+C00414,Customer 414,Fortaleza,CE
+C00415,Customer 415,Sao Paulo,SP
+C00416,Customer 416,Unknown,SP
+C00417,Customer 417,Sao Paulo,SP
+C00418,Customer 418,Salvador,BA
+C00419,Customer 419,Sao Paulo,SP
+C00420,Customer 420,Fortaleza,CE
+C00421,Customer 421,Curitiba,PR
+C00422,Customer 422,Sao Paulo,SP
+C00423,Customer 423,Sao Paulo,SP
+C00424,Customer 424,Sao Paulo,SP
+C00425,Customer 425,Brasilia,DF
+C00426,Customer 426,Salvador,BA
+C00427,Customer 427,Sao Paulo,SP
+C00428,Customer 428,Recife,PE
+C00429,Customer 429,Sao Paulo,SP
+C00430,Customer 430,Salvador,BA
+C00431,Customer 431,Campinas,SP
+C00432,Customer 432,Salvador,BA
+C00433,Customer 433,Curitiba,PR
+C00434,Customer 434,Recife,PE
+C00435,Customer 435,Sao Paulo,SP
+C00436,Customer 436,Sao Paulo,SP
+C00437,Customer 437,Sao Paulo,SP
+C00438,Customer 438,Belo Horizonte,MG
+C00439,Customer 439,Porto Alegre,RS
+C00440,Customer 440,Brasilia,DF
+C00441,Customer 441,Recife,PE
+C00442,Customer 442,Sao Paulo,SP
+C00443,Customer 443,Porto Alegre,RS
+C00444,Customer 444,Sao Paulo,SP
+C00445,Customer 445,Sao Paulo,SP
+C00446,Customer 446,Curitiba,PR
+C00447,Customer 447,Goiania,GO
+C00448,Customer 448,Brasilia,DF
+C00449,Customer 449,Unknown,SP
+C00450,Customer 450,Brasilia,DF
+C00451,Customer 451,Sao Paulo,SP
+C00452,Customer 452,Fortaleza,CE
+C00453,Customer 453,Curitiba,PR
+C00454,Customer 454,Sao Paulo,SP
+C00455,Customer 455,Sao Paulo,SP
+C00456,Customer 456,Sao Paulo,SP
+C00457,Customer 457,Goiania,GO
+C00458,Customer 458,Rio de Janeiro,RJ
+C00459,Customer 459,Salvador,BA
+C00460,Customer 460,Brasilia,DF
+C00461,Customer 461,Brasilia,DF
+C00462,Customer 462,Sao Paulo,SP
+C00463,Customer 463,Campinas,SP
+C00464,Customer 464,Rio de Janeiro,RJ
+C00465,Customer 465,Brasilia,DF
+C00466,Customer 466,Curitiba,PR
+C00467,Customer 467,Curitiba,PR
+C00468,Customer 468,Campinas,SP
+C00469,Customer 469,Sao Paulo,SP
+C00470,Customer 470,Belo Horizonte,MG
+C00471,Customer 471,Rio de Janeiro,RJ
+C00472,Customer 472,Rio de Janeiro,RJ
+C00473,Customer 473,Sao Paulo,SP
+C00474,Customer 474,Sao Paulo,SP
+C00475,Customer 475,Sao Paulo,SP
+C00476,Customer 476,Rio de Janeiro,RJ
+C00477,Customer 477,Rio de Janeiro,RJ
+C00478,Customer 478,Brasilia,DF
+C00479,Customer 479,Brasilia,DF
+C00480,Customer 480,Rio de Janeiro,RJ
+C00481,Customer 481,Rio de Janeiro,RJ
+C00482,Customer 482,Sao Paulo,SP
+C00483,Customer 483,Brasilia,DF
+C00484,Customer 484,Rio de Janeiro,RJ
+C00485,Customer 485,Sao Paulo,SP
+C00486,Customer 486,Rio de Janeiro,RJ
+C00487,Customer 487,Rio de Janeiro,RJ
+C00488,Customer 488,Sao Paulo,SP
+C00489,Customer 489,Brasilia,DF
+C00490,Customer 490,Belo Horizonte,MG
+C00491,Customer 491,Curitiba,PR
+C00492,Customer 492,Curitiba,PR
+C00493,Customer 493,Curitiba,PR
+C00494,Customer 494,Rio de Janeiro,RJ
+C00495,Customer 495,Salvador,BA
+C00496,Customer 496,Belo Horizonte,MG
+C00497,Customer 497,Rio de Janeiro,RJ
+C00498,Customer 498,Brasilia,DF
+C00499,Customer 499,Rio de Janeiro,RJ
+C00500,Customer 500,Belo Horizonte,MG
+C00501,Customer 501,Porto Alegre,RS
+C00502,Customer 502,Fortaleza,CE
+C00503,Customer 503,Campinas,SP
+C00504,Customer 504,Belo Horizonte,MG
+C00505,Customer 505,Belo Horizonte,MG
+C00506,Customer 506,Salvador,BA
+C00507,Customer 507,Rio de Janeiro,RJ
+C00508,Customer 508,Recife,PE
+C00509,Customer 509,Belo Horizonte,MG
+C00510,Customer 510,Sao Paulo,SP
+C00511,Customer 511,Sao Paulo,SP
+C00512,Customer 512,Recife,PE
+C00513,Customer 513,Sao Paulo,SP
+C00514,Customer 514,Sao Paulo,SP
+C00515,Customer 515,Rio de Janeiro,RJ
+C00516,Customer 516,Sao Paulo,SP
+C00517,Customer 517,Rio de Janeiro,RJ
+C00518,Customer 518,Porto Alegre,RS
+C00519,Customer 519,Sao Paulo,SP
+C00520,Customer 520,Salvador,BA
+C00521,Customer 521,Recife,PE
+C00522,Customer 522,Rio de Janeiro,RJ
+C00523,Customer 523,Sao Paulo,SP
+C00524,Customer 524,Brasilia,DF
+C00525,Customer 525,Sao Paulo,SP
+C00526,Customer 526,Rio de Janeiro,RJ
+C00527,Customer 527,Campinas,SP
+C00528,Customer 528,Goiania,GO
+C00529,Customer 529,Salvador,BA
+C00530,Customer 530,Rio de Janeiro,RJ
+C00531,Customer 531,Curitiba,PR
+C00532,Customer 532,Curitiba,PR
+C00533,Customer 533,Rio de Janeiro,RJ
+C00534,Customer 534,Curitiba,PR
+C00535,Customer 535,Sao Paulo,SP
+C00536,Customer 536,Sao Paulo,SP
+C00537,Customer 537,Belo Horizonte,MG
+C00538,Customer 538,Sao Paulo,SP
+C00539,Customer 539,Sao Paulo,SP
+C00540,Customer 540,Recife,PE
+C00541,Customer 541,Goiania,GO
+C00542,Customer 542,Belo Horizonte,MG
+C00543,Customer 543,Recife,PE
+C00544,Customer 544,Goiania,GO
+C00545,Customer 545,Sao Paulo,SP
+C00546,Customer 546,Rio de Janeiro,RJ
+C00547,Customer 547,Rio de Janeiro,RJ
+C00548,Customer 548,Sao Paulo,SP
+C00549,Customer 549,Porto Alegre,RS
+C00550,Customer 550,Rio de Janeiro,RJ
+C00551,Customer 551,Rio de Janeiro,RJ
+C00552,Customer 552,Sao Paulo,SP
+C00553,Customer 553,Sao Paulo,SP
+C00554,Customer 554,Fortaleza,CE
+C00555,Customer 555,Sao Paulo,SP
+C00556,Customer 556,Sao Paulo,SP
+C00557,Customer 557,Sao Paulo,SP
+C00558,Customer 558,Belo Horizonte,MG
+C00559,Customer 559,Brasilia,DF
+C00560,Customer 560,Belo Horizonte,MG
+C00561,Customer 561,Sao Paulo,SP
+C00562,Customer 562,Sao Paulo,SP
+C00563,Customer 563,Recife,PE
+C00564,Customer 564,Brasilia,DF
+C00565,Customer 565,Curitiba,PR
+C00566,Customer 566,Curitiba,PR
+C00567,Customer 567,Porto Alegre,RS
+C00568,Customer 568,Sao Paulo,SP
+C00569,Customer 569,Rio de Janeiro,RJ
+C00570,Customer 570,Belo Horizonte,MG
+C00571,Customer 571,Rio de Janeiro,RJ
+C00572,Customer 572,Recife,PE
+C00573,Customer 573,Belo Horizonte,MG
+C00574,Customer 574,Porto Alegre,RS
+C00575,Customer 575,Recife,PE
+C00576,Customer 576,Belo Horizonte,MG
+C00577,Customer 577,Fortaleza,CE
+C00578,Customer 578,Brasilia,DF
+C00579,Customer 579,Recife,PE
+C00580,Customer 580,Rio de Janeiro,RJ
+C00581,Customer 581,Belo Horizonte,MG
+C00582,Customer 582,Belo Horizonte,MG
+C00583,Customer 583,Sao Paulo,SP
+C00584,Customer 584,Rio de Janeiro,RJ
+C00585,Customer 585,Fortaleza,CE
+C00586,Customer 586,Brasilia,DF
+C00587,Customer 587,Sao Paulo,SP
+C00588,Customer 588,Rio de Janeiro,RJ
+C00589,Customer 589,Sao Paulo,SP
+C00590,Customer 590,Sao Paulo,SP
+C00591,Customer 591,Campinas,SP
+C00592,Customer 592,Rio de Janeiro,RJ
+C00593,Customer 593,Rio de Janeiro,RJ
+C00594,Customer 594,Brasilia,DF
+C00595,Customer 595,Sao Paulo,SP
+C00596,Customer 596,Sao Paulo,SP
+C00597,Customer 597,Curitiba,PR
+C00598,Customer 598,Brasilia,DF
+C00599,Customer 599,Goiania,GO
+C00600,Customer 600,Brasilia,DF
+C00601,Customer 601,Rio de Janeiro,RJ
+C00602,Customer 602,Porto Alegre,RS
+C00603,Customer 603,Fortaleza,CE
+C00604,Customer 604,Porto Alegre,RS
+C00605,Customer 605,Manaus,AM
+C00606,Customer 606,Salvador,BA
+C00607,Customer 607,Recife,PE
+C00608,Customer 608,Sao Paulo,SP
+C00609,Customer 609,Porto Alegre,RS
+C00610,Customer 610,Rio de Janeiro,RJ
+C00611,Customer 611,Belo Horizonte,MG
+C00612,Customer 612,Curitiba,PR
+C00613,Customer 613,Manaus,AM
+C00614,Customer 614,Goiania,GO
+C00615,Customer 615,Sao Paulo,SP
+C00616,Customer 616,Porto Alegre,RS
+C00617,Customer 617,Porto Alegre,RS
+C00618,Customer 618,Rio de Janeiro,RJ
+C00619,Customer 619,Sao Paulo,SP
+C00620,Customer 620,Unknown,SP
+C00621,Customer 621,Salvador,BA
+C00622,Customer 622,Belo Horizonte,MG
+C00623,Customer 623,Goiania,GO
+C00624,Customer 624,Rio de Janeiro,RJ
+C00625,Customer 625,Manaus,AM
+C00626,Customer 626,Rio de Janeiro,RJ
+C00627,Customer 627,Salvador,BA
+C00628,Customer 628,Sao Paulo,SP
+C00629,Customer 629,Belo Horizonte,MG
+C00630,Customer 630,Salvador,BA
+C00631,Customer 631,Campinas,SP
+C00632,Customer 632,Salvador,BA
+C00633,Customer 633,Sao Paulo,SP
+C00634,Customer 634,Rio de Janeiro,RJ
+C00635,Customer 635,Sao Paulo,SP
+C00636,Customer 636,Sao Paulo,SP
+C00637,Customer 637,Curitiba,PR
+C00638,Customer 638,Porto Alegre,RS
+C00639,Customer 639,Salvador,BA
+C00640,Customer 640,Recife,PE
+C00641,Customer 641,Porto Alegre,RS
+C00642,Customer 642,Salvador,BA
+C00643,Customer 643,Sao Paulo,SP
+C00644,Customer 644,Sao Paulo,SP
+C00645,Customer 645,Brasilia,DF
+C00646,Customer 646,Recife,PE
+C00647,Customer 647,Sao Paulo,SP
+C00648,Customer 648,Belo Horizonte,MG
+C00649,Customer 649,Curitiba,PR
+C00650,Customer 650,Sao Paulo,SP
+C00651,Customer 651,Rio de Janeiro,RJ
+C00652,Customer 652,Fortaleza,CE
+C00653,Customer 653,Curitiba,PR
+C00654,Customer 654,Sao Paulo,SP
+C00655,Customer 655,Recife,PE
+C00656,Customer 656,Rio de Janeiro,RJ
+C00657,Customer 657,Recife,PE
+C00658,Customer 658,Sao Paulo,SP
+C00659,Customer 659,Brasilia,DF
+C00660,Customer 660,Rio de Janeiro,RJ
+C00661,Customer 661,Sao Paulo,SP
+C00662,Customer 662,Fortaleza,CE
+C00663,Customer 663,Sao Paulo,SP
+C00664,Customer 664,Sao Paulo,SP
+C00665,Customer 665,Rio de Janeiro,RJ
+C00666,Customer 666,Porto Alegre,RS
+C00667,Customer 667,Salvador,BA
+C00668,Customer 668,Goiania,GO
+C00669,Customer 669,Sao Paulo,SP
+C00670,Customer 670,Rio de Janeiro,RJ
+C00671,Customer 671,Sao Paulo,SP
+C00672,Customer 672,Brasilia,DF
+C00673,Customer 673,Goiania,GO
+C00674,Customer 674,Curitiba,PR
+C00675,Customer 675,Brasilia,DF
+C00676,Customer 676,Rio de Janeiro,RJ
+C00677,Customer 677,Fortaleza,CE
+C00678,Customer 678,Belo Horizonte,MG
+C00679,Customer 679,Sao Paulo,SP
+C00680,Customer 680,Rio de Janeiro,RJ
+C00681,Customer 681,Sao Paulo,SP
+C00682,Customer 682,Sao Paulo,SP
+C00683,Customer 683,Sao Paulo,SP
+C00684,Customer 684,Rio de Janeiro,RJ
+C00685,Customer 685,Brasilia,DF
+C00686,Customer 686,Rio de Janeiro,RJ
+C00687,Customer 687,Rio de Janeiro,RJ
+C00688,Customer 688,Campinas,SP
+C00689,Customer 689,Porto Alegre,RS
+C00690,Customer 690,Belo Horizonte,MG
+C00691,Customer 691,Sao Paulo,SP
+C00692,Customer 692,Fortaleza,CE
+C00693,Customer 693,Sao Paulo,SP
+C00694,Customer 694,Rio de Janeiro,RJ
+C00695,Customer 695,Fortaleza,CE
+C00696,Customer 696,Belo Horizonte,MG
+C00697,Customer 697,Porto Alegre,RS
+C00698,Customer 698,Brasilia,DF
+C00699,Customer 699,Curitiba,PR
+C00700,Customer 700,Sao Paulo,SP
+C00701,Customer 701,Sao Paulo,SP
+C00702,Customer 702,Rio de Janeiro,RJ
+C00703,Customer 703,Sao Paulo,SP
+C00704,Customer 704,Recife,PE
+C00705,Customer 705,Sao Paulo,SP
+C00706,Customer 706,Belo Horizonte,MG
+C00707,Customer 707,Salvador,BA
+C00708,Customer 708,Salvador,BA
+C00709,Customer 709,Rio de Janeiro,RJ
+C00710,Customer 710,Rio de Janeiro,RJ
+C00711,Customer 711,Goiania,GO
+C00712,Customer 712,Curitiba,PR
+C00713,Customer 713,Salvador,BA
+C00714,Customer 714,Fortaleza,CE
+C00715,Customer 715,Salvador,BA
+C00716,Customer 716,Sao Paulo,SP
+C00717,Customer 717,Belo Horizonte,MG
+C00718,Customer 718,Sao Paulo,SP
+C00719,Customer 719,Curitiba,PR
+C00720,Customer 720,Campinas,SP
+C00721,Customer 721,Belo Horizonte,MG
+C00722,Customer 722,Rio de Janeiro,RJ
+C00723,Customer 723,Sao Paulo,SP
+C00724,Customer 724,Campinas,SP
+C00725,Customer 725,Sao Paulo,SP
+C00726,Customer 726,Sao Paulo,SP
+C00727,Customer 727,Sao Paulo,SP
+C00728,Customer 728,Sao Paulo,SP
+C00729,Customer 729,Rio de Janeiro,RJ
+C00730,Customer 730,Belo Horizonte,MG
+C00731,Customer 731,Rio de Janeiro,RJ
+C00732,Customer 732,Sao Paulo,SP
+C00733,Customer 733,Sao Paulo,SP
+C00734,Customer 734,Rio de Janeiro,RJ
+C00735,Customer 735,Sao Paulo,SP
+C00736,Customer 736,Curitiba,PR
+C00737,Customer 737,Sao Paulo,SP
+C00738,Customer 738,Rio de Janeiro,RJ
+C00739,Customer 739,Rio de Janeiro,RJ
+C00740,Customer 740,Rio de Janeiro,RJ
+C00741,Customer 741,Sao Paulo,SP
+C00742,Customer 742,Sao Paulo,SP
+C00743,Customer 743,Recife,PE
+C00744,Customer 744,Sao Paulo,SP
+C00745,Customer 745,Belo Horizonte,MG
+C00746,Customer 746,Belo Horizonte,MG
+C00747,Customer 747,Rio de Janeiro,RJ
+C00748,Customer 748,Rio de Janeiro,RJ
+C00749,Customer 749,Salvador,BA
+C00750,Customer 750,Recife,PE
+C00751,Customer 751,Sao Paulo,SP
+C00752,Customer 752,Rio de Janeiro,RJ
+C00753,Customer 753,Sao Paulo,SP
+C00754,Customer 754,Rio de Janeiro,RJ
+C00755,Customer 755,Curitiba,PR
+C00756,Customer 756,Sao Paulo,SP
+C00757,Customer 757,Rio de Janeiro,RJ
+C00758,Customer 758,Campinas,SP
+C00759,Customer 759,Sao Paulo,SP
+C00760,Customer 760,Rio de Janeiro,RJ
+C00761,Customer 761,Porto Alegre,RS
+C00762,Customer 762,Sao Paulo,SP
+C00763,Customer 763,Sao Paulo,SP
+C00764,Customer 764,Sao Paulo,SP
+C00765,Customer 765,Fortaleza,CE
+C00766,Customer 766,Sao Paulo,SP
+C00767,Customer 767,Sao Paulo,SP
+C00768,Customer 768,Sao Paulo,SP
+C00769,Customer 769,Sao Paulo,SP
+C00770,Customer 770,Brasilia,DF
+C00771,Customer 771,Sao Paulo,SP
+C00772,Customer 772,Belo Horizonte,MG
+C00773,Customer 773,Brasilia,DF
+C00774,Customer 774,Recife,PE
+C00775,Customer 775,Sao Paulo,SP
+C00776,Customer 776,Recife,PE
+C00777,Customer 777,Brasilia,DF
+C00778,Customer 778,Sao Paulo,SP
+C00779,Customer 779,Salvador,BA
+C00780,Customer 780,Recife,PE
+C00781,Customer 781,Sao Paulo,SP
+C00782,Customer 782,Fortaleza,CE
+C00783,Customer 783,Rio de Janeiro,RJ
+C00784,Customer 784,Brasilia,DF
+C00785,Customer 785,Goiania,GO
+C00786,Customer 786,Rio de Janeiro,RJ
+C00787,Customer 787,Salvador,BA
+C00788,Customer 788,Rio de Janeiro,RJ
+C00789,Customer 789,Salvador,BA
+C00790,Customer 790,Brasilia,DF
+C00791,Customer 791,Sao Paulo,SP
+C00792,Customer 792,Rio de Janeiro,RJ
+C00793,Customer 793,Rio de Janeiro,RJ
+C00794,Customer 794,Sao Paulo,SP
+C00795,Customer 795,Sao Paulo,SP
+C00796,Customer 796,Rio de Janeiro,RJ
+C00797,Customer 797,Sao Paulo,SP
+C00798,Customer 798,Sao Paulo,SP
+C00799,Customer 799,Porto Alegre,RS
+C00800,Customer 800,Curitiba,PR
+C00801,Customer 801,Porto Alegre,RS
+C00802,Customer 802,Rio de Janeiro,RJ
+C00803,Customer 803,Fortaleza,CE
+C00804,Customer 804,Brasilia,DF
+C00805,Customer 805,Sao Paulo,SP
+C00806,Customer 806,Sao Paulo,SP
+C00807,Customer 807,Unknown,PR
+C00808,Customer 808,Sao Paulo,SP
+C00809,Customer 809,Belo Horizonte,MG
+C00810,Customer 810,Goiania,GO
+C00811,Customer 811,Sao Paulo,SP
+C00812,Customer 812,Sao Paulo,SP
+C00813,Customer 813,Goiania,GO
+C00814,Customer 814,Brasilia,DF
+C00815,Customer 815,Sao Paulo,SP
+C00816,Customer 816,Fortaleza,CE
+C00817,Customer 817,Fortaleza,CE
+C00818,Customer 818,Belo Horizonte,MG
+C00819,Customer 819,Brasilia,DF
+C00820,Customer 820,Sao Paulo,SP
+C00821,Customer 821,Sao Paulo,SP
+C00822,Customer 822,Brasilia,DF
+C00823,Customer 823,Unknown,SP
+C00824,Customer 824,Curitiba,PR
+C00825,Customer 825,Recife,PE
+C00826,Customer 826,Sao Paulo,SP
+C00827,Customer 827,Brasilia,DF
+C00828,Customer 828,Sao Paulo,SP
+C00829,Customer 829,Recife,PE
+C00830,Customer 830,Sao Paulo,SP
+C00831,Customer 831,Brasilia,DF
+C00832,Customer 832,Belo Horizonte,MG
+C00833,Customer 833,Rio de Janeiro,RJ
+C00834,Customer 834,Curitiba,PR
+C00835,Customer 835,Porto Alegre,RS
+C00836,Customer 836,Belo Horizonte,MG
+C00837,Customer 837,Porto Alegre,RS
+C00838,Customer 838,Goiania,GO
+C00839,Customer 839,Rio de Janeiro,RJ
+C00840,Customer 840,Belo Horizonte,MG
+C00841,Customer 841,Sao Paulo,SP
+C00842,Customer 842,Salvador,BA
+C00843,Customer 843,Belo Horizonte,MG
+C00844,Customer 844,Rio de Janeiro,RJ
+C00845,Customer 845,Sao Paulo,SP
+C00846,Customer 846,Fortaleza,CE
+C00847,Customer 847,Rio de Janeiro,RJ
+C00848,Customer 848,Curitiba,PR
+C00849,Customer 849,Sao Paulo,SP
+C00850,Customer 850,Manaus,AM
+C00851,Customer 851,Sao Paulo,SP
+C00852,Customer 852,Sao Paulo,SP
+C00853,Customer 853,Recife,PE
+C00854,Customer 854,Fortaleza,CE
+C00855,Customer 855,Sao Paulo,SP
+C00856,Customer 856,Rio de Janeiro,RJ
+C00857,Customer 857,Porto Alegre,RS
+C00858,Customer 858,Recife,PE
+C00859,Customer 859,Rio de Janeiro,RJ
+C00860,Customer 860,Belo Horizonte,MG
+C00861,Customer 861,Porto Alegre,RS
+C00862,Customer 862,Porto Alegre,RS
+C00863,Customer 863,Salvador,BA
+C00864,Customer 864,Belo Horizonte,MG
+C00865,Customer 865,Sao Paulo,SP
+C00866,Customer 866,Fortaleza,CE
+C00867,Customer 867,Recife,PE
+C00868,Customer 868,Salvador,BA
+C00869,Customer 869,Sao Paulo,SP
+C00870,Customer 870,Sao Paulo,SP
+C00871,Customer 871,Porto Alegre,RS
+C00872,Customer 872,Sao Paulo,SP
+C00873,Customer 873,Manaus,AM
+C00874,Customer 874,Rio de Janeiro,RJ
+C00875,Customer 875,Porto Alegre,RS
+C00876,Customer 876,Fortaleza,CE
+C00877,Customer 877,Rio de Janeiro,RJ
+C00878,Customer 878,Rio de Janeiro,RJ
+C00879,Customer 879,Brasilia,DF
+C00880,Customer 880,Brasilia,DF
+C00881,Customer 881,Rio de Janeiro,RJ
+C00882,Customer 882,Brasilia,DF
+C00883,Customer 883,Campinas,SP
+C00884,Customer 884,Rio de Janeiro,RJ
+C00885,Customer 885,Sao Paulo,SP
+C00886,Customer 886,Rio de Janeiro,RJ
+C00887,Customer 887,Rio de Janeiro,RJ
+C00888,Customer 888,Sao Paulo,SP
+C00889,Customer 889,Sao Paulo,SP
+C00890,Customer 890,Curitiba,PR
+C00891,Customer 891,Rio de Janeiro,RJ
+C00892,Customer 892,Campinas,SP
+C00893,Customer 893,Sao Paulo,SP
+C00894,Customer 894,Sao Paulo,SP
+C00895,Customer 895,Porto Alegre,RS
+C00896,Customer 896,Fortaleza,CE
+C00897,Customer 897,Sao Paulo,SP
+C00898,Customer 898,Sao Paulo,SP
+C00899,Customer 899,Sao Paulo,SP
+C00900,Customer 900,Belo Horizonte,MG
+C00901,Customer 901,Rio de Janeiro,RJ
+C00902,Customer 902,Sao Paulo,SP
+C00903,Customer 903,Sao Paulo,SP
+C00904,Customer 904,Belo Horizonte,MG
+C00905,Customer 905,Campinas,SP
+C00906,Customer 906,Curitiba,PR
+C00907,Customer 907,Belo Horizonte,MG
+C00908,Customer 908,Sao Paulo,SP
+C00909,Customer 909,Sao Paulo,SP
+C00910,Customer 910,Sao Paulo,SP
+C00911,Customer 911,Porto Alegre,RS
+C00912,Customer 912,Recife,PE
+C00913,Customer 913,Fortaleza,CE
+C00914,Customer 914,Goiania,GO
+C00915,Customer 915,Goiania,GO
+C00916,Customer 916,Campinas,SP
+C00917,Customer 917,Sao Paulo,SP
+C00918,Customer 918,Sao Paulo,SP
+C00919,Customer 919,Rio de Janeiro,RJ
+C00920,Customer 920,Belo Horizonte,MG
+C00921,Customer 921,Sao Paulo,SP
+C00922,Customer 922,Recife,PE
+C00923,Customer 923,Brasilia,DF
+C00924,Customer 924,Belo Horizonte,MG
+C00925,Customer 925,Sao Paulo,SP
+C00926,Customer 926,Sao Paulo,SP
+C00927,Customer 927,Sao Paulo,SP
+C00928,Customer 928,Recife,PE
+C00929,Customer 929,Brasilia,DF
+C00930,Customer 930,Porto Alegre,RS
+C00931,Customer 931,Sao Paulo,SP
+C00932,Customer 932,Rio de Janeiro,RJ
+C00933,Customer 933,Rio de Janeiro,RJ
+C00934,Customer 934,Porto Alegre,RS
+C00935,Customer 935,Salvador,BA
+C00936,Customer 936,Sao Paulo,SP
+C00937,Customer 937,Campinas,SP
+C00938,Customer 938,Sao Paulo,SP
+C00939,Customer 939,Fortaleza,CE
+C00940,Customer 940,Sao Paulo,SP
+C00941,Customer 941,Sao Paulo,SP
+C00942,Customer 942,Recife,PE
+C00943,Customer 943,Sao Paulo,SP
+C00944,Customer 944,Rio de Janeiro,RJ
+C00945,Customer 945,Rio de Janeiro,RJ
+C00946,Customer 946,Sao Paulo,SP
+C00947,Customer 947,Porto Alegre,RS
+C00948,Customer 948,Recife,PE
+C00949,Customer 949,Recife,PE
+C00950,Customer 950,Rio de Janeiro,RJ
+C00951,Customer 951,Belo Horizonte,MG
+C00952,Customer 952,Sao Paulo,SP
+C00953,Customer 953,Sao Paulo,SP
+C00954,Customer 954,Sao Paulo,SP
+C00955,Customer 955,Campinas,SP
+C00956,Customer 956,Fortaleza,CE
+C00957,Customer 957,Salvador,BA
+C00958,Customer 958,Belo Horizonte,MG
+C00959,Customer 959,Belo Horizonte,MG
+C00960,Customer 960,Belo Horizonte,MG
+C00961,Customer 961,Belo Horizonte,MG
+C00962,Customer 962,Rio de Janeiro,RJ
+C00963,Customer 963,Sao Paulo,SP
+C00964,Customer 964,Sao Paulo,SP
+C00965,Customer 965,Campinas,SP
+C00966,Customer 966,Belo Horizonte,MG
+C00967,Customer 967,Campinas,SP
+C00968,Customer 968,Sao Paulo,SP
+C00969,Customer 969,Belo Horizonte,MG
+C00970,Customer 970,Sao Paulo,SP
+C00971,Customer 971,Sao Paulo,SP
+C00972,Customer 972,Sao Paulo,SP
+C00973,Customer 973,Sao Paulo,SP
+C00974,Customer 974,Fortaleza,CE
+C00975,Customer 975,Rio de Janeiro,RJ
+C00976,Customer 976,Brasilia,DF
+C00977,Customer 977,Rio de Janeiro,RJ
+C00978,Customer 978,Rio de Janeiro,RJ
+C00979,Customer 979,Belo Horizonte,MG
+C00980,Customer 980,Sao Paulo,SP
+C00981,Customer 981,Goiania,GO
+C00982,Customer 982,Salvador,BA
+C00983,Customer 983,Porto Alegre,RS
+C00984,Customer 984,Rio de Janeiro,RJ
+C00985,Customer 985,Sao Paulo,SP
+C00986,Customer 986,Campinas,SP
+C00987,Customer 987,Rio de Janeiro,RJ
+C00988,Customer 988,Sao Paulo,SP
+C00989,Customer 989,Rio de Janeiro,RJ
+C00990,Customer 990,Salvador,BA
+C00991,Customer 991,Brasilia,DF
+C00992,Customer 992,Porto Alegre,RS
+C00993,Customer 993,Salvador,BA
+C00994,Customer 994,Sao Paulo,SP
+C00995,Customer 995,Campinas,SP
+C00996,Customer 996,Rio de Janeiro,RJ
+C00997,Customer 997,Brasilia,DF
+C00998,Customer 998,Sao Paulo,SP
+C00999,Customer 999,Goiania,GO
+C01000,Customer 1000,Sao Paulo,SP
+C01001,Customer 1001,Sao Paulo,SP
+C01002,Customer 1002,Rio de Janeiro,RJ
+C01003,Customer 1003,Sao Paulo,SP
+C01004,Customer 1004,Sao Paulo,SP
+C01005,Customer 1005,Brasilia,DF
+C01006,Customer 1006,Rio de Janeiro,RJ
+C01007,Customer 1007,Campinas,SP
+C01008,Customer 1008,Rio de Janeiro,RJ
+C01009,Customer 1009,Porto Alegre,RS
+C01010,Customer 1010,Rio de Janeiro,RJ
+C01011,Customer 1011,Curitiba,PR
+C01012,Customer 1012,Brasilia,DF
+C01013,Customer 1013,Rio de Janeiro,RJ
+C01014,Customer 1014,Campinas,SP
+C01015,Customer 1015,Rio de Janeiro,RJ
+C01016,Customer 1016,Sao Paulo,SP
+C01017,Customer 1017,Curitiba,PR
+C01018,Customer 1018,Recife,PE
+C01019,Customer 1019,Sao Paulo,SP
+C01020,Customer 1020,Rio de Janeiro,RJ
+C01021,Customer 1021,Fortaleza,CE
+C01022,Customer 1022,Porto Alegre,RS
+C01023,Customer 1023,Goiania,GO
+C01024,Customer 1024,Belo Horizonte,MG
+C01025,Customer 1025,Curitiba,PR
+C01026,Customer 1026,Rio de Janeiro,RJ
+C01027,Customer 1027,Campinas,SP
+C01028,Customer 1028,Rio de Janeiro,RJ
+C01029,Customer 1029,Porto Alegre,RS
+C01030,Customer 1030,Rio de Janeiro,RJ
+C01031,Customer 1031,Belo Horizonte,MG
+C01032,Customer 1032,Porto Alegre,RS
+C01033,Customer 1033,Belo Horizonte,MG
+C01034,Customer 1034,Fortaleza,CE
+C01035,Customer 1035,Rio de Janeiro,RJ
+C01036,Customer 1036,Curitiba,PR
+C01037,Customer 1037,Rio de Janeiro,RJ
+C01038,Customer 1038,Rio de Janeiro,RJ
+C01039,Customer 1039,Rio de Janeiro,RJ
+C01040,Customer 1040,Sao Paulo,SP
+C01041,Customer 1041,Sao Paulo,SP
+C01042,Customer 1042,Curitiba,PR
+C01043,Customer 1043,Curitiba,PR
+C01044,Customer 1044,Curitiba,PR
+C01045,Customer 1045,Sao Paulo,SP
+C01046,Customer 1046,Rio de Janeiro,RJ
+C01047,Customer 1047,Sao Paulo,SP
+C01048,Customer 1048,Salvador,BA
+C01049,Customer 1049,Recife,PE
+C01050,Customer 1050,Sao Paulo,SP
+C01051,Customer 1051,Curitiba,PR
+C01052,Customer 1052,Sao Paulo,SP
+C01053,Customer 1053,Sao Paulo,SP
+C01054,Customer 1054,Sao Paulo,SP
+C01055,Customer 1055,Sao Paulo,SP
+C01056,Customer 1056,Curitiba,PR
+C01057,Customer 1057,Fortaleza,CE
+C01058,Customer 1058,Sao Paulo,SP
+C01059,Customer 1059,Belo Horizonte,MG
+C01060,Customer 1060,Curitiba,PR
+C01061,Customer 1061,Campinas,SP
+C01062,Customer 1062,Brasilia,DF
+C01063,Customer 1063,Sao Paulo,SP
+C01064,Customer 1064,Brasilia,DF
+C01065,Customer 1065,Rio de Janeiro,RJ
+C01066,Customer 1066,Manaus,AM
+C01067,Customer 1067,Rio de Janeiro,RJ
+C01068,Customer 1068,Curitiba,PR
+C01069,Customer 1069,Sao Paulo,SP
+C01070,Customer 1070,Rio de Janeiro,RJ
+C01071,Customer 1071,Recife,PE
+C01072,Customer 1072,Brasilia,DF
+C01073,Customer 1073,Rio de Janeiro,RJ
+C01074,Customer 1074,Campinas,SP
+C01075,Customer 1075,Recife,PE
+C01076,Customer 1076,Rio de Janeiro,RJ
+C01077,Customer 1077,Belo Horizonte,MG
+C01078,Customer 1078,Belo Horizonte,MG
+C01079,Customer 1079,Brasilia,DF
+C01080,Customer 1080,Rio de Janeiro,RJ
+C01081,Customer 1081,Sao Paulo,SP
+C01082,Customer 1082,Fortaleza,CE
+C01083,Customer 1083,Campinas,SP
+C01084,Customer 1084,Recife,PE
+C01085,Customer 1085,Manaus,AM
+C01086,Customer 1086,Porto Alegre,RS
+C01087,Customer 1087,Porto Alegre,RS
+C01088,Customer 1088,Porto Alegre,RS
+C01089,Customer 1089,Belo Horizonte,MG
+C01090,Customer 1090,Rio de Janeiro,RJ
+C01091,Customer 1091,Sao Paulo,SP
+C01092,Customer 1092,Curitiba,PR
+C01093,Customer 1093,Sao Paulo,SP
+C01094,Customer 1094,Sao Paulo,SP
+C01095,Customer 1095,Brasilia,DF
+C01096,Customer 1096,Rio de Janeiro,RJ
+C01097,Customer 1097,Sao Paulo,SP
+C01098,Customer 1098,Salvador,BA
+C01099,Customer 1099,Recife,PE
+C01100,Customer 1100,Sao Paulo,SP
+C01101,Customer 1101,Sao Paulo,SP
+C01102,Customer 1102,Rio de Janeiro,RJ
+C01103,Customer 1103,Salvador,BA
+C01104,Customer 1104,Recife,PE
+C01105,Customer 1105,Sao Paulo,SP
+C01106,Customer 1106,Salvador,BA
+C01107,Customer 1107,Sao Paulo,SP
+C01108,Customer 1108,Rio de Janeiro,RJ
+C01109,Customer 1109,Goiania,GO
+C01110,Customer 1110,Sao Paulo,SP
+C01111,Customer 1111,Sao Paulo,SP
+C01112,Customer 1112,Rio de Janeiro,RJ
+C01113,Customer 1113,Brasilia,DF
+C01114,Customer 1114,Campinas,SP
+C01115,Customer 1115,Goiania,GO
+C01116,Customer 1116,Sao Paulo,SP
+C01117,Customer 1117,Sao Paulo,SP
+C01118,Customer 1118,Unknown,BA
+C01119,Customer 1119,Sao Paulo,SP
+C01120,Customer 1120,Fortaleza,CE
+C01121,Customer 1121,Curitiba,PR
+C01122,Customer 1122,Sao Paulo,SP
+C01123,Customer 1123,Recife,PE
+C01124,Customer 1124,Sao Paulo,SP
+C01125,Customer 1125,Rio de Janeiro,RJ
+C01126,Customer 1126,Belo Horizonte,MG
+C01127,Customer 1127,Belo Horizonte,MG
+C01128,Customer 1128,Curitiba,PR
+C01129,Customer 1129,Curitiba,PR
+C01130,Customer 1130,Goiania,GO
+C01131,Customer 1131,Goiania,GO
+C01132,Customer 1132,Belo Horizonte,MG
+C01133,Customer 1133,Sao Paulo,SP
+C01134,Customer 1134,Porto Alegre,RS
+C01135,Customer 1135,Manaus,AM
+C01136,Customer 1136,Rio de Janeiro,RJ
+C01137,Customer 1137,Rio de Janeiro,RJ
+C01138,Customer 1138,Rio de Janeiro,RJ
+C01139,Customer 1139,Sao Paulo,SP
+C01140,Customer 1140,Curitiba,PR
+C01141,Customer 1141,Rio de Janeiro,RJ
+C01142,Customer 1142,Salvador,BA
+C01143,Customer 1143,Recife,PE
+C01144,Customer 1144,Salvador,BA
+C01145,Customer 1145,Rio de Janeiro,RJ
+C01146,Customer 1146,Rio de Janeiro,RJ
+C01147,Customer 1147,Porto Alegre,RS
+C01148,Customer 1148,Unknown,BA
+C01149,Customer 1149,Belo Horizonte,MG
+C01150,Customer 1150,Fortaleza,CE
+C01151,Customer 1151,Sao Paulo,SP
+C01152,Customer 1152,Recife,PE
+C01153,Customer 1153,Sao Paulo,SP
+C01154,Customer 1154,Sao Paulo,SP
+C01155,Customer 1155,Belo Horizonte,MG
+C01156,Customer 1156,Sao Paulo,SP
+C01157,Customer 1157,Sao Paulo,SP
+C01158,Customer 1158,Sao Paulo,SP
+C01159,Customer 1159,Rio de Janeiro,RJ
+C01160,Customer 1160,Salvador,BA
+C01161,Customer 1161,Sao Paulo,SP
+C01162,Customer 1162,Curitiba,PR
+C01163,Customer 1163,Salvador,BA
+C01164,Customer 1164,Sao Paulo,SP
+C01165,Customer 1165,Sao Paulo,SP
+C01166,Customer 1166,Recife,PE
+C01167,Customer 1167,Salvador,BA
+C01168,Customer 1168,Belo Horizonte,MG
+C01169,Customer 1169,Salvador,BA
+C01170,Customer 1170,Sao Paulo,SP
+C01171,Customer 1171,Rio de Janeiro,RJ
+C01172,Customer 1172,Porto Alegre,RS
+C01173,Customer 1173,Sao Paulo,SP
+C01174,Customer 1174,Porto Alegre,RS
+C01175,Customer 1175,Belo Horizonte,MG
+C01176,Customer 1176,Porto Alegre,RS
+C01177,Customer 1177,Rio de Janeiro,RJ
+C01178,Customer 1178,Rio de Janeiro,RJ
+C01179,Customer 1179,Sao Paulo,SP
+C01180,Customer 1180,Sao Paulo,SP
+C01181,Customer 1181,Porto Alegre,RS
+C01182,Customer 1182,Sao Paulo,SP
+C01183,Customer 1183,Sao Paulo,SP
+C01184,Customer 1184,Sao Paulo,SP
+C01185,Customer 1185,Sao Paulo,SP
+C01186,Customer 1186,Salvador,BA
+C01187,Customer 1187,Rio de Janeiro,RJ
+C01188,Customer 1188,Goiania,GO
+C01189,Customer 1189,Sao Paulo,SP
+C01190,Customer 1190,Curitiba,PR
+C01191,Customer 1191,Rio de Janeiro,RJ
+C01192,Customer 1192,Rio de Janeiro,RJ
+C01193,Customer 1193,Recife,PE
+C01194,Customer 1194,Manaus,AM
+C01195,Customer 1195,Recife,PE
+C01196,Customer 1196,Sao Paulo,SP
+C01197,Customer 1197,Sao Paulo,SP
+C01198,Customer 1198,Curitiba,PR
+C01199,Customer 1199,Sao Paulo,SP
+C01200,Customer 1200,Porto Alegre,RS

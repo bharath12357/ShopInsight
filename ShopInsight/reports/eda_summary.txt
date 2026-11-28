@@ -1,0 +1,68 @@
+=== customers (1200, 4) ===
+missing: 0
+               count unique         top freq
+customer_id     1200   1200      C00001    1
+customer_name   1200   1200  Customer 1    1
+customer_city   1200     13   Sao Paulo  360
+customer_state  1200     11          SP  413
+
+=== orders (2500, 9) ===
+missing: 656
+                       count unique                  top  freq      mean       std  min  25%  50%   75%   max
+order_id                2500   2500              O000001     1       NaN       NaN  NaN  NaN  NaN   NaN   NaN
+customer_id             2500   1200               C00156    12       NaN       NaN  NaN  NaN  NaN   NaN   NaN
+order_status            2500      6            delivered  2172       NaN       NaN  NaN  NaN  NaN   NaN   NaN
+order_purchase_date     2500   2500  2024-08-26 14:40:28     1       NaN       NaN  NaN  NaN  NaN   NaN   NaN
+order_delivered_date    2172   2172  2024-08-30 14:40:28     1       NaN       NaN  NaN  NaN  NaN   NaN   NaN
+order_estimated_date    2500   2500  2024-09-07 14:40:28     1       NaN       NaN  NaN  NaN  NaN   NaN   NaN
+delivery_days         2172.0    NaN                  NaN   NaN  7.121087  3.317885  2.0  4.0  7.0  10.0  18.0
+is_late               2500.0    NaN                  NaN   NaN    0.1292  0.335488  0.0  0.0  0.0   0.0   1.0
+order_month             2500     24              2024-12   202       NaN       NaN  NaN  NaN  NaN   NaN   NaN
+
+=== products (200, 5) ===
+missing: 0
+                  count unique                 top freq     mean         std   min      25%     50%      75%    max
+product_id          200    200               P0001    1      NaN         NaN   NaN      NaN     NaN      NaN    NaN
+product_name        200    200  Electronics Item 1    1      NaN         NaN   NaN      NaN     NaN      NaN    NaN
+product_category    200     12         Electronics   17      NaN         NaN   NaN      NaN     NaN      NaN    NaN
+base_price        200.0    NaN                 NaN  NaN  89.4823  130.774253  3.68  17.5525  34.225   89.185  776.1
+weight_kg         200.0    NaN                 NaN  NaN  7.86805     4.33753  0.26   3.6975   7.475  11.9825  14.98
+
+=== order_items (6074, 8) ===
+missing: 0
+                count unique      top freq        mean         std   min      25%     50%       75%      max
+order_id         6074   2498  O000003    5         NaN         NaN   NaN      NaN     NaN       NaN      NaN
+order_item_id  6074.0    NaN      NaN  NaN    2.043135    1.117551   1.0      1.0     2.0       3.0      5.0
+product_id       6074    200    P0170  730         NaN         NaN   NaN      NaN     NaN       NaN      NaN
+seller_id        6074     50     S037  148         NaN         NaN   NaN      NaN     NaN       NaN      NaN
+quantity       6074.0    NaN      NaN  NaN    1.594337    0.795637   1.0      1.0     1.0       2.0      3.0
+price          6074.0    NaN      NaN  NaN   84.942738  121.256456  3.33  16.9425   43.28   98.6525   852.02
+freight_value  6074.0    NaN      NaN  NaN   34.657125   17.130161  5.55   19.995   33.82   47.2275    79.58
+revenue        6074.0    NaN      NaN  NaN  135.247134   229.03139  3.33  24.4825  60.795  143.1825  2551.62
+
+=== payments (2500, 5) ===
+missing: 0
+                       count unique          top  freq       mean         std    min       25%     50%      75%     max
+order_id                2500   2500      O000001     1        NaN         NaN    NaN       NaN     NaN      NaN     NaN
+payment_sequential    2500.0    NaN          NaN   NaN        1.0         0.0    1.0       1.0     1.0      1.0     1.0
+payment_type            2500      5  credit_card  1240        NaN         NaN    NaN       NaN     NaN      NaN     NaN
+payment_installments  2500.0    NaN          NaN   NaN     2.6332    2.779235    1.0       1.0     1.0      3.0    10.0
+payment_value         2500.0    NaN          NaN   NaN  413.03232  409.124017  17.57  135.9025  290.69  540.025  2910.0
+
+=== reviews (1950, 4) ===
+missing: 0
+               count unique         top freq      mean      std  min  25%  50%  75%  max
+review_id       1950   1950     R000001    1       NaN      NaN  NaN  NaN  NaN  NaN  NaN
+order_id        1950   1950     O000001    1       NaN      NaN  NaN  NaN  NaN  NaN  NaN
+review_score  1950.0    NaN         NaN  NaN  3.941538  1.25941  1.0  3.0  4.0  5.0  5.0
+review_date     1950    673  2024-12-13   10       NaN      NaN  NaN  NaN  NaN  NaN  NaN
+
+=== sellers (50, 4) ===
+missing: 0
+             count unique        top freq
+seller_id       50     50       S001    1
+seller_name     50     50   Seller 1    1
+seller_city     50     12  Sao Paulo    6
+seller_state    50     11         SP   12
+
+Price outliers above IQR fence (221.22): 544 items

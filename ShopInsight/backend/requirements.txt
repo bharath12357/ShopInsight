@@ -1,0 +1,9 @@
+Flask==3.0.3
+Flask-Cors==4.0.1
+Werkzeug==3.0.3
+pandas
+numpy
+matplotlib
+openpyxl
+python-dotenv==1.0.1
+pytest
